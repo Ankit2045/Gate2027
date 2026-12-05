@@ -1,0 +1,12 @@
+node_modules/
+backend/.env
+frontend/dist/
+.DS_Store
+CS/
+CS.zip
+CS_sol/
+XH-C2/
+XH-C2.zip
+2026/
+database/backups/
+*.log

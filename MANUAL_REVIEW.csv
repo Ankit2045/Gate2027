@@ -1,0 +1,563 @@
+question_id,year,session,primary_subject,primary_topic,confidence,snippet
+GATE_2007_CS_CS_Q04,2007,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,Let G be the non-planar graph with the minimum possible number of edges. Then G has
+GATE_2007_CS_CS_Q15,2007,Single,Programming and Data Structures,C Programming,MEDIUM,"Consider the following segment of C-code: int j, n; j = 1; while (j <= n) j = j*2; The number of comparisons made in the execution of the lo"
+GATE_2007_CS_CS_Q31,2007,Single,Theory of Computation,Context-Free Grammars,MEDIUM,Which of the following languages is regular?
+GATE_2007_CS_CS_Q32,2007,Single,Digital Logic,Number Systems,MEDIUM,"Let f(w,x,y,z) =Z (0,4,5,7,8,9,13,15). Which of the following expressions are NOT equivalent to f? (P) x'y'z'+w'xy'+wy'z + xz (Q) w'y'z'+wx'"
+GATE_2007_CS_CS_Q37,2007,Single,Digital Logic,Sequential Circuits,MEDIUM,Consider a pipelined processor with the following four stages: IF: Instruction Fetch ID: Instruction Decode and Operand Fetch EX: Execute WB
+GATE_2007_CS_CS_Q45,2007,Single,Algorithms,Time and Space Complexity,MEDIUM,What is the time complexity of the following recursive function: int DoSomething (int n) ( if (n <= 2) return 1; else return (DoSomething (f
+GATE_2007_CS_CS_Q48,2007,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,Which of the following is TRUE about formulae in Conjunctive Normal Form?
+GATE_2007_CS_CS_Q52,2007,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"Consider the grammar with non-terminals N = {S,C,S,}, terminals T = {a, b, i, 1, e), with S as the start symbol, and the following set of ru"
+GATE_2007_CS_CS_Q59,2007,Single,Databases,Relational Algebra,MEDIUM,"Information about a collection of students is given by the relation studinfo(studid, name, sex). The relation enroll(studld, courseld) gives"
+GATE_2007_CS_CS_Q66,2007,Single,Compiler Design,Lexical Analysis,MEDIUM,In a token ring network the transmission speed is 10° bps and the propagation speed is 200 metres/us. The 1-bit delay in this network is equ
+GATE_2007_CS_CS_Q69,2007,Single,Digital Logic,Combinational Circuits,MEDIUM,The distance between two stations M and N is L kilometres. All frames are K bits long. The propagation delay per kilometre is t seconds. Let
+GATE_2007_CS_CS_Q71,2007,Single,Computer Organization and Architecture,Memory Hierarchy,MEDIUM,Assume that the memory is word addressable. The number of memory references for accessing the data in executing the program completely is
+GATE_2007_CS_CS_Q72,2007,Single,Computer Organization and Architecture,Memory Hierarchy,MEDIUM,"Assume that the memory is word addressable. After the execution of this program, the content of memory location 2010 is"
+GATE_2007_CS_CS_Q73,2007,Single,Computer Organization and Architecture,Memory Hierarchy,MEDIUM,"Assume that the memory is byte addressable and the word size is 32 bits. If an interrupt occurs during the execution of the instruction ""INC"
+GATE_2007_CS_CS_Q75,2007,Single,Theory of Computation,Finite Automata,MEDIUM,The minimum state automaton equivalent to the above FSA has the following number of states
+GATE_2007_CS_CS_Q77,2007,Single,Algorithms,Greedy Algorithms,MEDIUM,What is the average length of the correct answer to Q.76?
+GATE_2007_CS_CS_Q84,2007,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"How many distinct paths are there for the robot to reach the point (10,10) starting from the initial position (0,0) ?"
+GATE_2007_CS_CS_Q85,2007,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Suppose that the robot is not allowed to traverse the line segment from (4,4) to (5,4). With this constraint, how many distinct paths are th"
+GATE_2008_CS_CS_Q01,2008,Single,Engineering Mathematics,Calculus,MEDIUM,lim- x-sin x - equals *** x +cosx
+GATE_2008_CS_CS_Q06,2008,Single,Digital Logic,Number Systems,MEDIUM,"Let r denote number system radix. The only value(s) of r that satisfy the equation V121, =11, is/are"
+GATE_2008_CS_CS_Q07,2008,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,The most efficient algorithm for finding the number of connected components in an undirected graph on n vertices and m edges has time comple
+GATE_2008_CS_CS_Q15,2008,Single,Databases,Relational Model,MEDIUM,Which of the following tuple relational calculus expression(s) is/are equivalent to Vt e r(P(t)? I. -3 te r(P(t) II. 3 te r(P(t)) III. -3 te
+GATE_2008_CS_CS_Q18,2008,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Which combination of the integer variables x, y and z makes the variable a get the value 4 in the following expression? a = (x>y) ? ((x>z) ?"
+GATE_2008_CS_CS_Q24,2008,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Let P = i and Q= Z i, where k is a positive integer. Then"
+GATE_2008_CS_CS_Q30,2008,Single,Theory of Computation,Pushdown Automata,MEDIUM,"Let fsa and pda be two predicates such that fsa(x) means x is a finite state automaton, and pda(y) means that y is a pushdown automaton. Let"
+GATE_2008_CS_CS_Q31,2008,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,P and Q are two propositions. Which of the following logical expressions are equivalent? I. Pv~Q II.~(~P^Q) III. (P^Q)v (P^~Q)v (~P^~Q) IV. 
+GATE_2008_CS_CS_Q39,2008,Single,Algorithms,Time and Space Complexity,MEDIUM,"Consider the following functions: f(n)=2"" g(n)=n! h(n) = nlogn Which of the following statements about the asymptotic behaviour of f (n), g("
+GATE_2008_CS_CS_Q42,2008,Single,Algorithms,Graph Algorithms,MEDIUM,Gis a graph on n vertices and 2n-2 edges. The edges of G can be partitioned into two edge-disjoint spanning trees. Which of the following is
+GATE_2008_CS_CS_Q44,2008,Single,Algorithms,Complexity Analysis,MEDIUM,"The subset-sum problem is defined as follows: Given a set S of n positive integers and a positive integer W, determine whether there is a su"
+GATE_2008_CS_CS_Q49,2008,Single,Theory of Computation,Finite Automata,MEDIUM,Given below are two finite state automata (→ indicates the start state and F indicates a final state) Y: b →1 1 2 2 (F) 2 → 1 1 2(F) 1 1 Whi
+GATE_2008_CS_CS_Q51,2008,Single,Engineering Mathematics,Calculus,MEDIUM,"Match the following: (E) Checking that identifiers are declared before their use (P) L={a""b™c""d™| n≥1, m ≥ 1} (F) Number of formal parameter"
+GATE_2008_CS_CS_Q59,2008,Single,Operating Systems,Processes and Threads,MEDIUM,A client process P needs to make a TCP connection to a server process S. Consider the following situation: the server process S executes a s
+GATE_2008_CS_CS_Q64,2008,Single,Computer Organization and Architecture,CPU Organization,MEDIUM,Which of the following statements about synchronous and asynchronous 1/O is NOT true?
+GATE_2008_CS_CS_Q68,2008,Single,Engineering Mathematics,Calculus,MEDIUM,"Let R and S be two relations with the following schema R(P. Q. R1, R2, R3) S (L. Q, S1, S2) where (P,Q) is the key for both schemas. Which o"
+GATE_2008_CS_CS_Q70,2008,Single,Databases,Indexing,MEDIUM,"Consider a file of 16384 records. Each record is 32 bytes long and its key field is of size 6 bytes. The file is ordered on a non-key field,"
+GATE_2008_CS_CS_Q74,2008,Single,Algorithms,Time and Space Complexity,MEDIUM,The running time of f1 (n) and f2 (n) are
+GATE_2008_CS_CS_Q75,2008,Single,Engineering Mathematics,Discrete Mathematics,LOW,f1 (8) and £2 (8) return the values
+GATE_2008_CS_CS_Q78,2008,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"Which of the following recurrences does x, satisfy? (A) x„=2X„) ()=xLn2/n (D)x„=Xn-+Xn-2"
+GATE_2008_CS_CS_Q79,2008,Single,Theory of Computation,Context-Free Grammars,MEDIUM,The value of x3 is
+GATE_2009_CS_CS_Q01,2009,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,Which one of the following is NOT necessarily a property of a Group ?
+GATE_2009_CS_CS_Q02,2009,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,What is the chromatic number of an n-vertex simple connected graph which does not contain any odd length cycle ? Assumen≥2.
+GATE_2009_CS_CS_Q03,2009,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,Which one of the following is TRUE for any simple connected undirected graph with more than 2 vertices ?
+GATE_2009_CS_CS_Q08,2009,Single,Computer Organization and Architecture,CPU Organization,MEDIUM,A CPU generally handles an interrupt by executing an interrupt service routine
+GATE_2009_CS_CS_Q12,2009,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"S →aSa | bSb |a | b The language generated by the above grammar over the alphabet (a, b) is the set of"
+GATE_2009_CS_CS_Q22,2009,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,For the composition table of a cyclic group shown below a a b d b b d b d a b Which one of the following choices is correct ?
+GATE_2009_CS_CS_Q23,2009,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Which one of the following is the most appropriate logical formula to represent the statement : ""Gold and silver ornaments are precious"" The"
+GATE_2009_CS_CS_Q24,2009,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,The binary operation o is defined as follows : Q PoQ T T T F T F F F T Which one of the following is equivalent to P v Q?
+GATE_2009_CS_CS_Q25,2009,Single,Engineering Mathematics,Calculus,MEDIUM,л/4 (1 - tan x) /(1+ tan x)dx evaluates to
+GATE_2009_CS_CS_Q26,2009,Single,Engineering Mathematics,Calculus,MEDIUM,Consider the following well-formed formulae : I. -Vx(P(x)) II. -]x(P(x)) III. →3x(-P(x)) IV. Ix(-P(x)) Which of the above are equivalent?
+GATE_2009_CS_CS_Q27,2009,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"Given the following state table of an FSM with two states A and B, one input and one output : Present State A Present State B Input Next Sta"
+GATE_2009_CS_CS_Q54,2009,Single,Programming and Data Structures,Arrays,MEDIUM,"The values of ((i,j) could be obtained by dynamic programming based on the correct recursive definition of ((i,j) of the form given above, u"
+GATE_2010_CS_CS_Q01,2010,Single,Engineering Mathematics,Discrete Mathematics,LOW,"LerC=(V.E) be a grapt. Dufine 5(G)= Ei, xel. Where i, is the rumier of vertices of dlegres ot in G.If S and Tare lwo different rrees with §("
+GATE_2010_CS_CS_Q03,2010,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,What is the possible number of reflexive relations on a sel of 5 clements?
+GATE_2010_CS_CS_Q05,2010,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Whae iste eatue er um (- i)"" ?"
+GATE_2010_CS_CS_Q15,2010,Single,Computer Networks,IP Addressing,MEDIUM,One of the header fields in an il' datagram is uhe Time-lo-Live (TTL.) field. Which of the following silemnents best explains the nced for i
+GATE_2010_CS_CS_Q27,2010,Single,Engineering Mathematics,Probability and Statistics,MEDIUM,What is the probability that a divisor of 10 is a multiple of 10%?
+GATE_2010_CS_CS_Q29,2010,Single,Engineering Mathematics,Linear Algebra,MEDIUM,"Consider the following rnatrix 31 If the eigenyalues of A are 4 and 8, then"
+GATE_2010_CS_CS_Q30,2010,Single,Engineering Mathematics,Calculus,MEDIUM,"Suppose the predicale F(x.y,r) is used to represent the statement that person x can fool person y at lime 1. Which one of the statements bil"
+GATE_2010_CS_CS_Q37,2010,Single,Engineering Mathematics,Discrete Mathematics,LOW,"The program below uses six lemporary varíables a, b, c, d, e, f. a =1 = 10 =20 a + b e =c + d f = c + e b=c +e é =b+ f =5 + e return d + f A"
+GATE_2010_CS_CS_Q42,2010,Single,Theory of Computation,Finite Automata,MEDIUM,Consider the following schedule for transactions T1. T2 and T3: I1 I2 I3 Read (X) Read (Y) Read (Y) Wrile (Y) Write (X) Write (X) Read (X) W
+GATE_2010_CS_CS_Q44,2010,Single,Engineering Mathematics,Discrete Mathematics,LOW,The following program is to de lesled for stalement coverage: begin if la ==b] {S1; exit;} else if (c == d) (S2;} else (S3; exit;) S4; end T
+GATE_2010_CS_CS_Q50,2010,Single,Programming and Data Structures,Trees,MEDIUM,What is the minimurn possible weight of a spanning tree I' in this graph such that vertex () is a leaf node in the tree T?
+GATE_2010_CS_CS_Q51,2010,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,What is the minimum possible weight ofa palh Pfronssenlex1tovertex 2inthis graph such that P contains al most 3 edges?
+GATE_2010_CS_GA_Q59,2010,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"25 persons are in a room. 15 uf them play hockey, 17 of them play football and 10 of them play both hockey and football. Then the number of "
+GATE_2010_CS_GA_Q60,2010,Single,General Aptitude,Quantitative Aptitude,MEDIUM,(Aj fallow: land (B) unaware : sleeper (C) wit : jester (D) renovated : house
+GATE_2010_CS_GA_Q61,2010,Single,General Aptitude,Quantitative Aptitude,MEDIUM,- Q.65 carry two marks each. Q.61 If 137 + 276 = 435 how much is 731 + 672°
+GATE_2010_CS_GA_Q65,2010,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"Corme digis 2. 2, 3, 3, 3, 4, 1. 4, 4 how many distincl 4 dişit numbers greater inan 3000 can he (A) 50 (B)5I 1C) 52 (D) 54 65"
+GATE_2011_CS_CS_Q03,2011,Single,Engineering Mathematics,Probability and Statistics,MEDIUM,"If two fair coins are flipped and at least one of the outcomes is known to be a head, what is the probability that both outcomes are heads?"
+GATE_2011_CS_CS_Q04,2011,Single,Computer Networks,Application Layer,MEDIUM,Consider different activities related to email. ml: Send an email from a mail client to a mail server m2: Download an email from mailbox ser
+GATE_2011_CS_CS_Q05,2011,Single,Theory of Computation,Context-Free Grammars,MEDIUM,A company needs to develop a strategy for software product development for which it has a choice Parameter Language L1 Language L2 Man years
+GATE_2011_CS_CS_Q16,2011,Single,Operating Systems,Virtual Memory,MEDIUM,"A thread is usually defined as a ""light weight process"" because an operating system (OS) maintains smaller data structures for a thread than"
+GATE_2011_CS_CS_Q26,2011,Single,Theory of Computation,Regular Expressions,MEDIUM,"Consider the languages L1, L2 and L3 as given below. LI={0""1'|p, qEN), L2=(0P1'lp, geNand p=9) and L3= {0P1'0"" | p, g, r e N and p=q= r). Wh"
+GATE_2011_CS_CS_Q28,2011,Single,Digital Logic,Sequential Circuits,MEDIUM,"On a non-pipelined sequential processor, a program segment, which is a part of the interrupt service routine, is given to transfer 500 bytes"
+GATE_2011_CS_CS_Q30,2011,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Which one of the following options is CORRECT given three positive integers x, y and ż, and a predicate P(x)=-(x=1)1Vy(]z(x=y*z)=(y=x)v(y=1)"
+GATE_2011_CS_CS_Q31,2011,Single,Engineering Mathematics,Discrete Mathematics,LOW,cosx-isin x
+GATE_2011_CS_CS_Q34,2011,Single,Engineering Mathematics,Probability and Statistics,MEDIUM,A deck of 5 cards (each carrying a distinct number from 1 to 5) is shuffled thoroughly. Two cards are then removed one at a time from the de
+GATE_2011_CS_CS_Q37,2011,Single,Algorithms,Time and Space Complexity,MEDIUM,"Which of the given options provides the increasing order of asymptotic complexity of functions fi,fz, f3 and fa? f,(n)=2"" fz(n)=n312 J3(n) ="
+GATE_2011_CS_CS_Q48,2011,Single,Programming and Data Structures,C Programming,MEDIUM,"What is the return value of the function foo when it is called as foo (345, 10)?"
+GATE_2011_CS_CS_Q49,2011,Single,Programming and Data Structures,C Programming,MEDIUM,"What is the return value of the function foo when it is called as foo (513, 2)?"
+GATE_2011_CS_CS_Q55,2011,Single,Algorithms,Greedy Algorithms,MEDIUM,The length of the path from vs to V6 in the MST of previous question with n = 10 is
+GATE_2011_CS_GA_Q64,2011,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"A transporter receives the same number of orders each day. Currently, he has some pending orders (backlog) to be shipped. If he uses 7 truck"
+GATE_2012_CS_CS_Q01,2012,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,Consider the following logical inferences. I: If it rains then the cricket match will not be played. The cricket match was played. Inference
+GATE_2012_CS_CS_Q06,2012,Single,Digital Logic,Boolean Algebra,MEDIUM,"The truth table X OK I (X, Y) 0 1 1 1 represents the Boolean function"
+GATE_2012_CS_CS_Q10,2012,Single,Computer Networks,IP Addressing,MEDIUM,The protocol data unit (PDU) for the application layer in the Internet stack is
+GATE_2012_CS_CS_Q13,2012,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"What is the correct translation of the following statement into mathematical logic? ""Some real numbers are rational"""
+GATE_2012_CS_CS_Q16,2012,Single,Computer Organization and Architecture,CPU Organization,MEDIUM,The recurrence relation capturing the optimal execution time of the Towers of Hanoi problem with n discs is
+GATE_2012_CS_CS_Q17,2012,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let G be a simple undirected planar graph on 10 vertices with 15 edges. If G is a connected graph, then the number of bounded faces in any e"
+GATE_2012_CS_CS_Q19,2012,Single,Computer Organization and Architecture,Memory Hierarchy,MEDIUM,The amount of ROM needed to implement a 4 bit multiplier is
+GATE_2012_CS_CS_Q20,2012,Single,Computer Organization and Architecture,Pipelining,MEDIUM,Register renaming is done in pipelined processors
+GATE_2012_CS_CS_Q25,2012,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"Given the language L = {ab, aa, baa), which of the following strings are in L*? 1) abaabaaabaa 2) aaaabaaaa baaaaabaaaab baaaaabaa"
+GATE_2012_CS_CS_Q26,2012,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,Which of the following graphs is isomorphic to
+GATE_2012_CS_CS_Q28,2012,Single,Engineering Mathematics,Calculus,MEDIUM,"The bisection method is applied to compute a zero of the functionf(x) =x*-x°-x'- 4 in the interval [1,9]. The method converges to a solution"
+GATE_2012_CS_CS_Q33,2012,Single,Engineering Mathematics,Probability and Statistics,MEDIUM,"Suppose a fair six-sided die is rolled once. If the value on the die is 1, 2, or 3, the die is rolled a second time. What is the probability"
+GATE_2012_CS_CS_Q36,2012,Single,Programming and Data Structures,C Programming,MEDIUM,"empty: (REAR+1) mod n == FRONT empty: REAR == FRONT Consider the program given below, in a block-structured pseudo-language with lexical sco"
+GATE_2012_CS_CS_Q37,2012,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,How many onto (or surjective) functions are there from an n-element (n o 2) set to a 2-element set?
+GATE_2012_CS_CS_Q38,2012,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let G be a complete undirected graph on 6 vertices. If vertices of G are labeled, then the number of distinct cycles of length 4 in G is equ"
+GATE_2013_CS_CS_Q01,2013,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,A binary operation D on a set of integers is defined as x®y=x' + y? . Which one of the following statements is TRUE about ?
+GATE_2013_CS_CS_Q03,2013,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Which one of the following does NOT equal 1 y Y, 1 x(x+1) 1 x+1 x'+1"
+GATE_2013_CS_CS_Q04,2013,Single,Digital Logic,Number Systems,MEDIUM,The smallest integer that can be represented by an 8-bit number in 2's complement form is
+GATE_2013_CS_CS_Q08,2013,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"Consider the languages L=$ and Ly ={a). Which one of the following represents L, LUL ?"
+GATE_2013_CS_CS_Q18,2013,Single,Algorithms,Complexity Analysis,MEDIUM,Which of the following statements are TRUE? 1. The problem of determining whether there exists a cycle in an undirected graph is in P. 2. Th
+GATE_2013_CS_CS_Q19,2013,Single,Algorithms,Dynamic Programming,MEDIUM,What is the time complexity of Bellman-Ford single-source shortest path algorithm on a complete graph of n vertices?
+GATE_2013_CS_CS_Q23,2013,Single,Engineering Mathematics,Discrete Mathematics,LOW,Function f is known at the following points: 2.4 27 3.0
+GATE_2013_CS_CS_Q24,2013,Single,Engineering Mathematics,Calculus,MEDIUM,f(x) 0.09 0.36 0.81
+GATE_2013_CS_CS_Q25,2013,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,3.24 4.41 5.76 7.29 9.00 The value of f° f (x) dx computed using the trapezoidal rule is (A) 8.983 (B) 9.003 (C) 9.017 (D) 9.045 Q.24 Consid
+GATE_2013_CS_CS_Q27,2013,Single,Engineering Mathematics,Calculus,MEDIUM,"What is the logical translation of the following statement? ""None of my friends are perfect."""
+GATE_2013_CS_CS_Q31,2013,Single,Programming and Data Structures,C Programming,MEDIUM,"Consider the following function: int unknown (int n) { int i, j, k=0; •(i=n/2; i<=n; itt) foI (j=2; j<=n; j=j*2) =k+ n/2; return (k) ; } The"
+GATE_2013_CS_CS_Q35,2013,Single,Databases,Relational Model,MEDIUM,"Consider the following relational schema. Students(rollno: integer, sname: string) Courses(courseno: integer, cname: string) Registration(ro"
+GATE_2013_CS_CS_Q42,2013,Single,Programming and Data Structures,C Programming,MEDIUM,"What is the return value of f (p, p), if the value of p is initialized to 5 before the call? Note that the first parameter is passed by refe"
+GATE_2013_CS_CS_Q46,2013,Single,Digital Logic,Combinational Circuits,MEDIUM,A RAM chip has a capacity of 1024 words of 8 bits each (1K × 8). The number of 2 x 4 decoders with enable line needed to construct a 16K × 1
+GATE_2013_CS_CS_Q47,2013,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,Which one of the following is NOT logically equivalent to - 7x (V y (a) л Vz (B))?
+GATE_2013_CS_CS_Q48,2013,Single,Computer Organization and Architecture,Instruction Set Architecture,MEDIUM,"Suppose the instruction set architecture of the processor has only two registers. The only allowed compiler optimization is code motion, whi"
+GATE_2013_CS_CS_Q49,2013,Single,Compiler Design,Code Optimization,MEDIUM,What is the minimum number of registers needed in the instruction set architecture of the processor to compile this code segment without any
+GATE_2013_CS_CS_Q50,2013,Single,Programming and Data Structures,C Programming,MEDIUM,"The tester now tests the program on all input strings of length five consisting of characters 'a', 'b','c','d' and 'e' with duplicates allow"
+GATE_2013_CS_CS_Q51,2013,Single,Programming and Data Structures,C Programming,MEDIUM,"If array A is made to hold the string ""abcde"", which of the above four test cases will be successful in exposing the flaw in this procedure?"
+GATE_2013_CS_CS_Q52,2013,Single,Programming and Data Structures,Arrays,MEDIUM,What is the size of a page in KB in this computer?
+GATE_2013_CS_CS_Q53,2013,Single,Computer Organization and Architecture,Cache,MEDIUM,What is the minimum number of page colours needed to guarantee that no two synonyms map to different sets in the processor cache of this com
+GATE_2013_CS_GA_Q58,2013,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"What will be the maximum sum of 44,42, 40,.....?"
+GATE_2013_CS_GA_Q59,2013,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"Were you a bird, you _in the sky."
+GATE_2013_CS_GA_Q61,2013,Single,General Aptitude,Quantitative Aptitude,MEDIUM,Find the sum of the expression 1 1 1 VI+V2 +..............+• V2 +V3 V3+N4 V80+ V81
+GATE_2013_CS_GA_Q63,2013,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"After several defeats in wars, Robert Bruce went in exile and wanted to commit suicide. Just before committing suicide, he came across a spi"
+GATE_2013_CS_GA_Q65,2013,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"The current erection cost of a structure is Rs. 13,200. If the labour wages per day increase by 1/5 of the current wages and the working hou"
+GATE_2014_CS1_GA_Q04,2014,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"If (z + 1/z)2 = 98, compute (zº + 1/z'). wwowias-hstsoammntas,nye@agieiran tmnstsiat.cor"
+GATE_2014_CS1_GA_Q05,2014,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"The rots of 𝑎𝑎𝑥𝑥2 + 𝑏𝑏𝑥𝑥 + 𝑐𝑐 = 0 are real and positive. a, b and c are real. Then 𝑎𝑎𝑥𝑥2 + 𝑏𝑏|𝑥𝑥| + 𝑐𝑐 = 0 has"
+GATE_2014_CS1_GA_Q10,2014,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"When a point inside of a tetrahedron (a solid with four triangular surfaces) is connected by straight lines to its corners, how many (new) i"
+GATE_2014_CS1_CS_Q02,2014,CS-1,Engineering Mathematics,Probability and Statistics,MEDIUM,Suppose you break a stick of unit length at a point chosen uniformly at random. Then the expected length of the shorter stick is
+GATE_2014_CS1_CS_Q03,2014,CS-1,Algorithms,Graph Algorithms,MEDIUM,"Let G=(V,E) be a directed graph where V is the set of vertices and E the set of edges. Then which one of the following graphs has the same s"
+GATE_2014_CS1_CS_Q08,2014,CS-1,Digital Logic,Number Systems,MEDIUM,The base (or radix) of the number system such that the following equation holds is 312 13.1 20
+GATE_2014_CS1_CS_Q12,2014,CS-1,Programming and Data Structures,Trees,MEDIUM,Consider a rooted n node binary tree represented using pointers. The best upper bound on the time required to determine the number of subtre
+GATE_2014_CS1_CS_Q13,2014,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,Consider the directed graph given below. Which one of the following is TRUE?
+GATE_2014_CS1_CS_Q15,2014,CS-1,Theory of Computation,Context-Free Grammars,MEDIUM,Which one of the following is TRUE?
+GATE_2014_CS1_CS_Q37,2014,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"There are 5 bags labeled 1 to 5. All the coins in a given bag have the same weight. Some bags have coins of weight 10 gm, others have coins "
+GATE_2014_CS1_CS_Q41,2014,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following C function in which size is the number of elements in the array E: int MyX (int *E, unsigned int size) int Y = 0; int"
+GATE_2014_CS1_CS_Q42,2014,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,Consider the following pseudo code. What is the total number of multiplications to be performed? D = 2 for i = 1 to n do for j = i to n do f
+GATE_2014_CS1_CS_Q46,2014,CS-1,Engineering Mathematics,Calculus,MEDIUM,"The function f(x) = x sin x satisfies the following equation: f""(x) + f(x) + t cosx = 0. The value of t is"
+GATE_2014_CS1_CS_Q49,2014,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"The value of X is A pennant is a sequence of numbers, each number being 1 or 2. An n-pennant is a sequence of numbers with sum equal to n. F"
+GATE_2014_CS1_CS_Q50,2014,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Let S denote the set of all functions f: {0,1}4 → {0,1). Denote by N the number of functions from S to the set {0,1). The value of logz logz"
+GATE_2014_CS1_CS_Q51,2014,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider an undirected graph G where self-loops are not allowed. The vertex set of G is {(i,j):1 ≤ i ≤ 12,1 ≤ j ≤ 12). There is an edge betw"
+GATE_2014_CS1_CS_Q53,2014,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Which one of the following propositional logic formulas is TRUE when exactly two of p, q, and r are TRUE? (A) ((p=9)1r)V(p191~r) (B)(~(p→9)1"
+GATE_2014_CS2_GA_Q02,2014,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,Who was coming to see us this evening?
+GATE_2014_CS2_GA_Q03,2014,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,Match the columns. Column 1 Column 2 2) eistorate P) misrepresent Q) soak completely 3) saturate 4) utilize S) destroy utterly
+GATE_2014_CS2_GA_Q05,2014,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,The value of /12 + V12 +V12 + ... is
+GATE_2014_CS2_GA_Q08,2014,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"If x is real and |x2 - 2x + 3| = 11, then possible values of | - x3 + x2 - x| include"
+GATE_2014_CS2_GA_Q10,2014,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,At what time between 6 a. m. and 7 a. m. will the minute hand and hour hand of a clock make an angle closest to 60°?
+GATE_2014_CS2_CS_Q01,2014,CS-2,Engineering Mathematics,Probability and Statistics,MEDIUM,The security system at an IT office is composed of 10 computers of which exactly four are working. To check whether the system is functional
+GATE_2014_CS2_CS_Q02,2014,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Each of the nine words in the sentence ""The quick brown fox jumps over the lazy dog"" is written on a separate piece of paper. These nine pie"
+GATE_2014_CS2_CS_Q03,2014,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,The maximum number of edges in a bipartite graph on 12 vertices is
+GATE_2014_CS2_CS_Q05,2014,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"A non-zero polynomial f (x) of degree 3 has roots at x = 1,x = 2 and x = 3. Which one of the following must be TRUE?"
+GATE_2014_CS2_CS_Q09,2014,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Consider the function func shown below: int func (int num) { int count = 0; while (num) { count++; num>>= 1; } return (count); }
+GATE_2014_CS2_CS_Q10,2014,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,The value returned by func (435) is
+GATE_2014_CS2_CS_Q11,2014,CS-2,Programming and Data Structures,C Programming,MEDIUM,"Suppose n and p are unsigned int variables in a C program. We wish to set p to ""C3. If n is large, which one of the following statements is "
+GATE_2014_CS2_CS_Q13,2014,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,Which one of the following correctly determines the solution of the recurrence relation with T(1) =1? T(n) = 2T (E) + logn
+GATE_2014_CS2_CS_Q17,2014,CS-2,Theory of Computation,Context-Free Grammars,MEDIUM,"Consider the grammar defined by the following production rules, with two operators * and + S→T*P T→U|T*U P→Q+PIQ Q →Id U →Id Which one of th"
+GATE_2014_CS2_CS_Q18,2014,CS-2,Compiler Design,Runtime Environments,MEDIUM,Which one of the following is NOT performed during compilation?
+GATE_2014_CS2_CS_Q19,2014,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Which one of the following is TRUE?
+GATE_2014_CS2_CS_Q22,2014,CS-2,Computer Organization and Architecture,CPU Organization,MEDIUM,Given an instance of the STUDENTS relation as shown below: StudentID StudentName StudentEmail StudentAge CPI 2345 Shankar shankar@math X 9.4
+GATE_2014_CS2_CS_Q25,2014,CS-2,Computer Networks,IP Addressing,MEDIUM,"In the diagram shown below, L1 is an Ethernet LAN and L2 is a Token-Ring LAN. An IP packet originates from sender S and traverses to R, as s"
+GATE_2014_CS2_CS_Q30,2014,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Consider a join (relation algebra) between relations I (R) and s (S) using the nested loop method. There are 3 buffers each of size equal to
+GATE_2014_CS2_CS_Q32,2014,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Three processes A, B and C each execute a loop of 100 iterations. In each iteration of the loop, a process performs a single computation tha"
+GATE_2014_CS2_CS_Q36,2014,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Let L1 = {w € {0,1)*Iw has at least as many occurrences of (110)'s as (011)'s}. 42 = {w E {0,1)"" | w has at least as many occurrences of (00"
+GATE_2014_CS2_CS_Q38,2014,CS-2,Databases,SQL,MEDIUM,"Suppose P, Q, R, S, T are sorted sequences having lengths 20, 24, 30, 35, 50 respectively. They are to be merged into a single sequence by m"
+GATE_2014_CS2_CS_Q40,2014,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Consider the following function double f (double x) { if ( abs (x*x - 3) < 0.01) return x; else return f(x/2 + 1.5/x); } Give a value q (to 
+GATE_2014_CS2_CS_Q48,2014,CS-2,Engineering Mathematics,Probability and Statistics,MEDIUM,"The probability that a given positive integer lying between 1 and 100 (both inclusive) is NOT divisible by 2, 3 or 5 is"
+GATE_2014_CS2_CS_Q49,2014,CS-2,Engineering Mathematics,Calculus,MEDIUM,The number of distinct positive integral factors of 2014 is
+GATE_2014_CS2_CS_Q51,2014,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,A cycle on n vertices is isomorphic to its complement. The value of n is _
+GATE_2014_CS2_CS_Q53,2014,CS-2,Digital Logic,Boolean Algebra,MEDIUM,Which one of the following Boolean expressions is NOT a tautology?
+GATE_2014_CS3_GA_Q02,2014,CS-3,General Aptitude,Quantitative Aptitude,MEDIUM,"If she how to calibrate the instrument, she done the experiment."
+GATE_2014_CS3_GA_Q06,2014,CS-3,General Aptitude,Quantitative Aptitude,MEDIUM,A dance programme is scheduled for 10.00 a.m. Some students are participating in the programme and they need to come an hour earlier than th
+GATE_2014_CS3_GA_Q08,2014,CS-3,General Aptitude,Quantitative Aptitude,MEDIUM,"The Gross Domestic Product (GDP) in Rupees grew at 7% during 2012-2013. For international comparison, the GDP is compared in US Dollars (USD"
+GATE_2014_CS3_CS_Q01,2014,CS-3,Digital Logic,Number Systems,MEDIUM,Consider the following statements: P: Good mobile phones are not cheap Q: Cheap mobile phones are not gooc L: P implies Q M: Q implies P N: 
+GATE_2014_CS3_CS_Q03,2014,CS-3,Engineering Mathematics,Discrete Mathematics,MEDIUM,Let G be a group with 15 elements. Let L be a subgroup of G. It is known that L # G and that the size of L is at least 4. The size of L is
+GATE_2014_CS3_CS_Q06,2014,CS-3,Engineering Mathematics,Calculus,MEDIUM,"If So|xsinx|dx =ktt, then the value of k is equalto"
+GATE_2014_CS3_CS_Q11,2014,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"The minimum number of arithmetic operations required to evaluate the polynomial P(X) = X5 +4X3 +6X+5 for a given value of X, using only one "
+GATE_2014_CS3_CS_Q12,2014,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,Consider the following rooted tree with the vertex labeled P as the root: P R CS03 Oт U V S • W The order in which the nodes are visited dur
+GATE_2014_CS3_CS_Q13,2014,CS-3,Algorithms,Searching and Sorting,MEDIUM,Suppose depth first search is executed on the graph below starting at some unknown vertex. Assume that a recursive call to visit a vertex is
+GATE_2014_CS3_CS_Q37,2014,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"Suppose you want to move from 0 to 100 on the number line. In each step, you either move right by a unit distance or you take a shortcut. A "
+GATE_2014_CS3_CS_Q38,2014,CS-3,Algorithms,Complexity Analysis,MEDIUM,Consider the decision problem 2CNFSAT defined as follows: {Ф | Ф is a satisfiable propositional formula in CNF with at most two literals per
+GATE_2014_CS3_CS_Q39,2014,CS-3,Programming and Data Structures,Trees,MEDIUM,Suppose we have a balanced binary search tree T holding n numbers. We are given two numbers Land H and wish to sum up all the numbers in T t
+GATE_2014_CS3_CS_Q47,2014,CS-3,Engineering Mathematics,Calculus,MEDIUM,"The value of the integral given below is l""xcosx dx"
+GATE_2014_CS3_CS_Q48,2014,CS-3,Engineering Mathematics,Probability and Statistics,MEDIUM,"Let Sbe a sample space and two mutually exclusive events A and B be such that AU B = S. If P(.) denotes the probability of the event, the ma"
+GATE_2014_CS3_CS_Q49,2014,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the set of all functions f: {0,1,...,2014} → {0,1,...,2014} such that f (f(i)) = і, for all 0 ≤ i ≤ 2014. Consider the following st"
+GATE_2014_CS3_CS_Q50,2014,CS-3,Engineering Mathematics,Discrete Mathematics,MEDIUM,"There are two elements x, y in a group (G,*) such that every element in the group can be written as a product of some number of x's and y's "
+GATE_2014_CS3_CS_Q51,2014,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"If G is a forest with n vertices and k connected components, how many edges does G have?"
+GATE_2014_CS3_CS_Q52,2014,CS-3,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let § denote the minimum degree of a vertex in a graph. For all planar graphs on n vertices with б ≥ 3, which one of the following is TRUE?"
+GATE_2014_CS3_CS_Q53,2014,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"The CORRECT formula for the sentence, ""not all rainy days are cold"" is"
+GATE_2015_CS1_GA_Q01,2015,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,Didn't you buy when you went shopping?
+GATE_2015_CS1_GA_Q03,2015,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,Which one of the following combinations is incorrect?
+GATE_2015_CS1_GA_Q09,2015,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"Question Type : MCO The probabilities that a student passes in Mathematics, Physics and Chemistry are m p, and c respectively. Of these subj"
+GATE_2015_CS1_CS_Q11,2015,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,g(h(x)) If g(x) =1-Xand h(x) =- r-I then - 15: h(g(x)) h(x) -1
+GATE_2015_CS1_CS_Q12,2015,CS-1,Engineering Mathematics,Calculus,MEDIUM,limx→o x1/x is
+GATE_2015_CS1_CS_Q19,2015,CS-1,Digital Logic,Number Systems,MEDIUM,Which one of the following is NOT equivalent to p + q?
+GATE_2015_CS1_CS_Q20,2015,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"For a set A, the power set of A is denoted by 2A '. If A = (5, (6), (7)), which of the following options are TRUE? IØE2A II.Ø S 2A III. (5, "
+GATE_2015_CS1_CS_Q22,2015,CS-1,Compiler Design,Intermediate Code Generation,MEDIUM,"For computers based on three-address instruction formats, each address field can be used to specify which of the following: (S1) A memory op"
+GATE_2015_CS1_CS_Q24,2015,CS-1,Computer Networks,Network Security,MEDIUM,Suppose that everyone in a group of N people wants to communicate secretly with the N-1 others using symmetric key cryptographic system. The
+GATE_2015_CS1_CS_Q30,2015,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,The following two functions P1 and P2 that share a variable B with an initial value of 2 execute concurrently. P1() { P2( ) C=B - 1; D 2 *B;
+GATE_2015_CS1_CS_Q32,2015,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,A file is organized so that the ordering of data records is the same as or close to the ordering of data entries in some index. Then that in
+GATE_2015_CS1_CS_Q35,2015,CS-1,Programming and Data Structures,Trees,MEDIUM,What are the worst-case complexities of insertion and deletion of a key in a binary search tree?
+GATE_2015_CS1_CS_Q36,2015,CS-1,Digital Logic,Combinational Circuits,MEDIUM,Suppose that the stop-and-wait protocol is used on a link with a bit rate of 64 kilobits per second and 20 milliseconds propagation delay. A
+GATE_2015_CS1_CS_Q40,2015,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,The binary operator ‡ is defined by the following truth table. _P79 0 0 0 1 1 1 0 1 1 0 Which one of the following is true about the binary 
+GATE_2015_CS1_CS_Q41,2015,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,99 1 x=1 [x(xr+1)
+GATE_2015_CS1_CS_Q43,2015,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the operations f(x,Y,z) = X'YZ + XY + Y'Z' and g(X,Y,z) = X'YZ + X'YŹ' + xY. Which one of the following is correct?"
+GATE_2015_CS1_CS_Q44,2015,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let G be a connected planar graph with 10 vertices. If the number of edges on each face is three, then the number of edges in G is"
+GATE_2015_CS1_CS_Q45,2015,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,Let a„ represent the number of bit strings of length n containing two consecutive 1s. What is the recurrence relation for a„ ?
+GATE_2015_CS1_CS_Q50,2015,CS-1,Digital Logic,Sequential Circuits,MEDIUM,"Consider the NPDA (Q = (9o,91.92}, 2 = (0,1), Г = (0,1, L), 8, 9o, 1, F = (92}), where (as per usual convention) Q is the set of states, Z i"
+GATE_2015_CS1_CS_Q52,2015,CS-1,Engineering Mathematics,Linear Algebra,MEDIUM,"Consider a uniprocessor system executing three tasks T1, T2 and T3, each of which is composed of an infinite sequence of jobs (or instances)"
+GATE_2015_CS1_CS_Q58,2015,CS-1,Engineering Mathematics,Calculus,MEDIUM,2/л cos(1/x) -dx = 1/л
+GATE_2015_CS1_CS_Q64,2015,CS-1,Programming and Data Structures,C Programming,MEDIUM,Consider the following C function. int funl (int n) { for (i=1; i<n; t+i) { p=0; for (j=n; j>l; j=j/2) ++p; for (k=1; k<p; k=k*2) ++g; retur
+GATE_2015_CS1_CS_Q65,2015,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following pseudo code, where x and y are positive integers. begin g := 0 I :=X while r ≥y do begin T:=r-Y := g + 1 end end The "
+GATE_2015_CS2_GA_Q01,2015,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,We our friend's birthday and we how to make it up to him
+GATE_2015_CS2_GA_Q03,2015,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"A genenc term that includes various items of clothing such as a skirt, a pair of trousers and a shirt is"
+GATE_2015_CS2_GA_Q05,2015,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,Consider a function f(x) = 1-Ixl on-1 ≤ x ≤1. The value of x at which the function attains a maximum and the maximum value of the function a
+GATE_2015_CS2_CS_Q11,2015,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following two statements. S1: If a candidate is known to be corrupt, then he will not be elected S2: If a candidate is kind, he"
+GATE_2015_CS2_CS_Q14,2015,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,The number of divisors of 2100 is
+GATE_2015_CS2_CS_Q16,2015,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,An unordered list contains n distinct elements. The number of comparisons to find an element in this list that is neither maximum nor minimu
+GATE_2015_CS2_CS_Q22,2015,CS-2,Programming and Data Structures,Trees,MEDIUM,Consider a complete binary tree where the left and the right subtrees of the root are max-heaps. The lower bound for the number of operation
+GATE_2015_CS2_CS_Q23,2015,CS-2,Programming and Data Structures,Trees,MEDIUM,A binary tree T has 20 leaves. The number of nodes in T having two children is _
+GATE_2015_CS2_CS_Q24,2015,CS-2,Programming and Data Structures,C Programming,MEDIUM,"Consider the following C function. int fun (int n) { int x=1,k; if (n==1) return x; for (k=1; k<n; ++k) x = x + fun(k) * fun (n-k); return x"
+GATE_2015_CS2_CS_Q27,2015,CS-2,Theory of Computation,Finite Automata,MEDIUM,Match the following: P. Lexical analysis 1. Graph coloring Q. Parsing 2. DFA minumization R. Register allocation 3. Post-order traversal S. 
+GATE_2015_CS2_CS_Q31,2015,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Consider the following transaction involving two bank accounts x and y. read (x) ; x := x - 50; write(x); read(y); y:= y + 50; write(y) The 
+GATE_2015_CS2_CS_Q34,2015,CS-2,Digital Logic,Combinational Circuits,MEDIUM,A link has a transmission speed of 10° bits/sec. It uses data packets of size 1000 bytes each. Assume that the acknowledgment has negligible
+GATE_2015_CS2_CS_Q37,2015,CS-2,Computer Networks,MAC,MEDIUM,Host A sends a UDP datagram containing 8880 bytes of user data to host B over an Ethernet LAN. Ethernet frames may carry data up to 1500 byt
+GATE_2015_CS2_CS_Q39,2015,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Consider a simple checkpointing protocol and the following set of operations in the log. (start, T4); (write, T4, y, 2, 3); (start, T1); (co"
+GATE_2015_CS2_CS_Q46,2015,CS-2,Theory of Computation,Context-Free Grammars,MEDIUM,"Which of the following languages is/ are regular? Li: (WXW""| W; xE {a, b)"" and |wl, lx > 03, W is the reverse of string w Is: {a""b|m=n and m"
+GATE_2015_CS2_CS_Q51,2015,CS-2,Engineering Mathematics,Calculus,MEDIUM,The secant method is used to find the root of an equation f(x) = 0. It is started from two distinct estimates %a and xb for the root. It is 
+GATE_2015_CS2_CS_Q53,2015,CS-2,Digital Logic,Sequential Circuits,MEDIUM,"Consider the sequence of machine instructions given below: MUL RS, RO, R1 DIV R6, R2, R3 ADD R7, R5, R6 SUB R8, R7, R4 In the above sequence"
+GATE_2015_CS2_CS_Q54,2015,CS-2,Digital Logic,Number Systems,MEDIUM,"Consider a processor with byte-addressable memory. Assume that all registers, including Program Counter (PC) and Program Status Word (PSW), "
+GATE_2015_CS2_CS_Q59,2015,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,Let X and Y denote the sets containing 2 and 20 distinct objects respectively and Fdenote the set of all possible functions defined from X t
+GATE_2015_CS2_CS_Q61,2015,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,"A graph is self-complementary if it is isomorphic to its complement. For all self-complementary graphs on n vertices, n is"
+GATE_2015_CS2_CS_Q63,2015,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,Which one of the following well formed formulae is a tautology?
+GATE_2015_CS2_CS_Q64,2015,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Which one of the following assertions concerning code inspection and code walkthrough is true?
+GATE_2015_CS3_GA_Q01,2015,CS-3,General Aptitude,Quantitative Aptitude,MEDIUM,Extreme focus on syllabus and studying for tests has become such a dominant concern of Indian students that they close their minds to anythi
+GATE_2015_CS3_GA_Q02,2015,CS-3,General Aptitude,Quantitative Aptitude,MEDIUM,Select the pair that best expresses a relationship similar to that expressed in the pair: Children : Pediatrician
+GATE_2015_CS3_GA_Q03,2015,CS-3,General Aptitude,Quantitative Aptitude,MEDIUM,"The Tamil version of John Abraham-starrer Madras Cafe cleared by the Censor Board with no cuts last week, but the film's distributors no tak"
+GATE_2015_CS3_GA_Q04,2015,CS-3,General Aptitude,Quantitative Aptitude,MEDIUM,"IfROAD is written as URDG, then SWAN should be written as:"
+GATE_2015_CS3_GA_Q05,2015,CS-3,General Aptitude,Quantitative Aptitude,MEDIUM,A function f(x) is linear and has a value of 29 at x = -2 and 39 at x = 3. Find its value at x = 5.
+GATE_2015_CS3_GA_Q10,2015,CS-3,General Aptitude,Quantitative Aptitude,MEDIUM,"The head of a newly formed government desires to appount five of the six selected members P, Q. R, S, T, and U to portfolios of Home, Power,"
+GATE_2015_CS3_CS_Q12,2015,CS-3,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Suppose U is the power set of the set S = (1,2,3,4,5,6). For any T e U, let |T| denote the number of elements in T and T' denote the complem"
+GATE_2015_CS3_CS_Q14,2015,CS-3,Engineering Mathematics,Calculus,MEDIUM,The maximum number of processes that can be in Ready state for a computer system with n CPUs is
+GATE_2015_CS3_CS_Q15,2015,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"Among simple LR (SLR), canonical LR, and look-ahead LR (LALR), which of the following pairs identify the method that is very easy to impleme"
+GATE_2015_CS3_CS_Q18,2015,CS-3,Programming and Data Structures,C Programming,MEDIUM,"In a web server, ten WebPages are stored with the URLs of the form http://www.yourname.com/var.html; where, var is a different number from 1"
+GATE_2015_CS3_CS_Q20,2015,CS-3,Computer Networks,TCP and UDP,MEDIUM,Consider the equality Zỉ = Xand the following choices for X i=0 I. e(nt) II. 0(15) III. 0(n5) IV. 2(1°) The equality above remains correct i
+GATE_2015_CS3_CS_Q24,2015,CS-3,Engineering Mathematics,Calculus,MEDIUM,The value of limx→0o (1 + x2)e * is 1
+GATE_2015_CS3_CS_Q26,2015,CS-3,Engineering Mathematics,Probability and Statistics,MEDIUM,"In a room there are only two types of people, namely Type 1 and Type 2. Type 1 people always tell the truth and Type 2 people always lie. Yo"
+GATE_2015_CS3_CS_Q28,2015,CS-3,Programming and Data Structures,Stacks,MEDIUM,The result evaluating the postfix expression 10 5 + 60 6 / * 8 - is
+GATE_2015_CS3_CS_Q33,2015,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"Consider a software program that is artificially seeded with 100 faults. While testing this program, 159 faults are detected, out of which 7"
+GATE_2015_CS3_CS_Q34,2015,CS-3,Computer Organization and Architecture,Cache,MEDIUM,"Consider a machine with a byte addressable main memory of 2° bytes, block size of 16 bytes and a direct mapped cache having 2"" cache lines. "
+GATE_2015_CS3_CS_Q48,2015,CS-3,Computer Organization and Architecture,Pipelining,MEDIUM,"Consider the following reservation table for a pipeline having three stages S1, S2 and S3- Time → 1 2 3 4 5 X X The minimum average latency "
+GATE_2015_CS3_CS_Q51,2015,CS-3,Databases,Transactions,MEDIUM,Consider the following partial Schedule S involving two transactions T1 and T2. Only the read and the write operations have been shown. The 
+GATE_2015_CS3_CS_Q52,2015,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"If the following system has non-trivial solution, px+qy+rz =0 qx+ry+pz=0 rx+ py +qz = 0, then which one of the following options is TRUE?"
+GATE_2015_CS3_CS_Q54,2015,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"If for non 20r0 x, af () + Br ()-4-25 where a b then ] /(l)dr is (4) 22-6 a(ln2 - 25)+476] ()2-6! a(2 ln 2 - 25)-- (0) 167 a(21m2 - 25)+476 "
+GATE_2015_CS3_CS_Q56,2015,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,Two hosts are connected via a packet switch with 10' bits per second links. Each link has a reception of the last bit of the data in microse
+GATE_2015_CS3_CS_Q59,2015,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,Consider the equation (43)x = (y3)g where x and y are unknown. The number of possible solutions is
+GATE_2015_CS3_CS_Q63,2015,CS-3,Algorithms,Time and Space Complexity,MEDIUM,"Suppose c = (c[O], ...,c[k - 1]) is an array of length k, where all the entries are from the set {0, 1}. For any positive integers a and n, "
+GATE_2015_CS3_CS_Q64,2015,CS-3,Engineering Mathematics,Discrete Mathematics,LOW,"Let f(n) = n and g(n) = n(lt sinn) , where n is a positive integer. Which of the following statements 1s/are correct? I. f(n) = 0(g(n)) II. "
+GATE_2016_CS1_GA_Q02,2016,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,A rewording of something written or spoken is a ______________.
+GATE_2016_CS1_GA_Q09,2016,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"If f(𝑥𝑥) = 2𝑥𝑥7 + 3𝑥𝑥 − 5, which of the following is a factor of f(x)?"
+GATE_2016_CS1_GA_Q10,2016,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"In a process, the number of cycles to failure decreases exponentially with an increase in load. At a load of 80 units, it takes 100 cycles f"
+GATE_2016_CS1_CS_Q02,2016,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,Let an be the number of n-bit strings that do NOT contain two consecutive 1s. Which one of the following is the recurrence relation for an?
+GATE_2016_CS1_CS_Q03,2016,CS-1,Engineering Mathematics,Calculus,MEDIUM,lim x→4 sin(x−4) x−4= .
+GATE_2016_CS1_CS_Q04,2016,CS-1,Engineering Mathematics,Probability and Statistics,MEDIUM,"A probability density function on the interval [a, 1] is given by 1/x2 and outside this interval the value of the function is zero. The valu"
+GATE_2016_CS1_CS_Q07,2016,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,The 16-bit 2’s complement representation of an integer is 1111 1111 1111 0101; its decimal representation is .
+GATE_2016_CS1_CS_Q09,2016,CS-1,Computer Organization and Architecture,Memory Hierarchy,MEDIUM,"A processor can support a maximum memory of 4 GB, where the memory is word-addressable (a word consists of two bytes). The size of the addre"
+GATE_2016_CS1_CS_Q11,2016,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,Consider the following directed graph: b c a f d e The number of different topological orderings of the vertices of the graph is .
+GATE_2016_CS1_CS_Q16,2016,CS-1,Theory of Computation,Context-Free Grammars,MEDIUM,Which of the following languages is generated by the given grammar? S −→ aS |bS |ε
+GATE_2016_CS1_CS_Q17,2016,CS-1,Algorithms,Complexity Analysis,MEDIUM,"Which of the following decision problems are undecidable? I. Given NFAs N1 and Nz, is L(N1) NL(N2) = Ф? II. Given a CFG G = (N,E, P,S) and a"
+GATE_2016_CS1_CS_Q18,2016,CS-1,Theory of Computation,Regular Expressions,MEDIUM,Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive Os and two cons
+GATE_2016_CS1_CS_Q22,2016,CS-1,Operating Systems,Deadlocks,MEDIUM,Which one of the following is NOT a part of the ACID properties of database transactions?
+GATE_2016_CS1_CS_Q26,2016,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,The coefficient of x12 in (x3 + x4 + x5 + x6 +···)3 is .
+GATE_2016_CS1_CS_Q27,2016,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider the recurrence relation a1 = 8, an = 6n2 + 2n + an−1. Let a99 = K ×104. The value of K is ."
+GATE_2016_CS1_CS_Q28,2016,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"A function f : N+ →N+, defined on the set of positive integers N+, satisfies the following properties: f (n) = f (n/2) if n is even f (n) = "
+GATE_2016_CS1_CS_Q34,2016,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"The following function computes the maximum value contained in an integer array p[] of size n (n >= 1). int max(int *p, int n) { int a=0, b="
+GATE_2016_CS1_CS_Q37,2016,CS-1,Programming and Data Structures,Trees,MEDIUM,An operator delete(i) for a binary heap data structure is to be designed to delete the item in the i-th node. Assume that the heap is implem
+GATE_2016_CS1_CS_Q38,2016,CS-1,Algorithms,Graph Algorithms,MEDIUM,"Consider the weighted undirected graph with 4 vertices, where the weight of edge {i, j}is given by the entry Wi j in the matrix W. W=    "
+GATE_2016_CS1_CS_Q39,2016,CS-1,Algorithms,Greedy Algorithms,MEDIUM,"Let G be a complete undirected graph on 4 vertices, having 6 edges with weights being 1, 2, 3, 4, 5, and 6. The maximum possible weight that"
+GATE_2016_CS1_CS_Q51,2016,CS-1,Operating Systems,Deadlocks,MEDIUM,"Consider the following two phase locking protocol. Suppose a transaction T accesses (for read or write operations), a certain set of objects"
+GATE_2016_CS1_CS_Q55,2016,CS-1,Digital Logic,Combinational Circuits,MEDIUM,A sender uses the Stop-and-Wait ARQ protocol for reliable transmission of frames. Frames are of size 1000 bytes and the transmission rate at
+GATE_2016_CS2_GA_Q01,2016,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,The man who is now Municipal Commissioner worked as ____________________.
+GATE_2016_CS2_GA_Q05,2016,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"In a quadratic function, the value of the product of the roots (α, β) is 4. Find the value of 𝛼𝛼𝑛𝑛 + 𝛽𝛽𝑛𝑛 𝛼𝛼−𝑛𝑛 + 𝛽𝛽−𝑛𝑛"
+GATE_2016_CS2_GA_Q06,2016,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"Among 150 faculty members in an institute, 55 are connected with each other through Facebook® and 85 are connected through WhatsApp® . 30 fa"
+GATE_2016_CS2_GA_Q10,2016,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,f(x) x Choose the correct expression for f(x) given in the graph.
+GATE_2016_CS2_CS_Q03,2016,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,The minimum number of colours that is sufficient to vertex-colour any planar graph is
+GATE_2016_CS2_CS_Q04,2016,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,". Consider the systems, each consisting of m linear equations in n variables. I. If m < n, then all such systems have a solution II. If m > "
+GATE_2016_CS2_CS_Q09,2016,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Let X be the number of distinct 16-bit integers in 2’s complement representation. Let Y be the number of distinct 16-bit integers in sign ma
+GATE_2016_CS2_CS_Q17,2016,CS-2,Theory of Computation,Context-Free Grammars,MEDIUM,Language L1 is defined by the grammar: S1 →aS1b|ε Language L2 is defined by the grammar: S2 →abS2|ε Consider the following statements: P: L1
+GATE_2016_CS2_CS_Q19,2016,CS-2,Theory of Computation,Regular Expressions,MEDIUM,Match the following: (P) Lexical analysis (Q) Top down parsing (R) Semantic analysis (S) Runtime environments (i) Leftmost derivation (ii) T
+GATE_2016_CS2_CS_Q24,2016,CS-2,Programming and Data Structures,Hashing,MEDIUM,"In an Ethernet local area network, which one of the following statements is TRUE?"
+GATE_2016_CS2_CS_Q28,2016,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider a set U of 23 different compounds in a Chemistry lab. There is a subset S of U of 9 compounds, each of which reacts with exactly 3 "
+GATE_2016_CS2_CS_Q29,2016,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"The value of the expression 1399(mod 17), in the range 0 to 16, is ."
+GATE_2016_CS2_CS_Q30,2016,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Suppose the functions F and G can be computed in 5 and 3 nanoseconds by functional units UF and UG, respectively. Given two instances of UF "
+GATE_2016_CS2_CS_Q35,2016,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"The following function computes XY for positive integers X and Y. int exp(int X, int Y) { int res = 1, a = X, b = Y; while ( b != 0 ){ if ( "
+GATE_2016_CS2_CS_Q36,2016,CS-2,Programming and Data Structures,Trees,MEDIUM,Consider the following New-order strategy for traversing a binary tree: •Visit the root; •Visit the right subtree using New-order; •Visit th
+GATE_2016_CS2_CS_Q38,2016,CS-2,Engineering Mathematics,Linear Algebra,MEDIUM,"Let A1, A2, A3, and A4 be four matrices of dimensions 10 ×5, 5 ×20, 20 ×10, and 10 ×5, respectively. The minimum number of scalar multiplica"
+GATE_2016_CS2_CS_Q54,2016,CS-2,Programming and Data Structures,Hashing,MEDIUM,"For the IEEE 802.11 MAC protocol for wireless communication, which of the following statements is/are TRUE? I. At least three non-overlappin"
+GATE_2016_CS2_CS_Q55,2016,CS-2,Digital Logic,Combinational Circuits,MEDIUM,Consider a 128×103 bits/second satellite communication link with one way propagation delay of 150 milliseconds. Selective retransmission (re
+GATE_2017_CS1_CS_Q01,2017,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,The statement (- P) = (-g) is logically equivalent to which of the statements below? I P→q I. 97P III. (-g) v p IV. (-p)vq
+GATE_2017_CS1_CS_Q02,2017,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider the first-order logic sentence F:Vx(3yR(x,y)). Assuming non-empty logical domains, which of the sentences below are implied by F? I"
+GATE_2017_CS1_CS_Q03,2017,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Let q.....c, be scalars, not all zero, such that c,a, = O where a, are columm vectors in R"" Consider the set of linear equations Ax =b where"
+GATE_2017_CS1_CS_Q04,2017,CS-1,Algorithms,Time and Space Complexity,MEDIUM,"Consider the following functions from positive integers to real mumbers: 100 10. Vn. n. log,n. The CORRECT arrangement of the above function"
+GATE_2017_CS1_CS_Q07,2017,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,The n-bit fixed-point representation of an unsigned real number Xuses fbits for the fraction part. Let i =n-f.The range of decimal values fo
+GATE_2017_CS1_CS_Q09,2017,CS-1,Digital Logic,Number Systems,MEDIUM,"When two 8-bit numbers 4, . A, and B,.•Bo in 2's complement representation (with A, and B, as the least significant bits) are added using a "
+GATE_2017_CS1_CS_Q11,2017,CS-1,Computer Organization and Architecture,Addressing Modes,MEDIUM,Consider the C struct defined below: struct data ( int marks [100]; char grade; int cnumber; struct data student; The base address of studen
+GATE_2017_CS1_CS_Q18,2017,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,Threads of a process share
+GATE_2017_CS1_CS_Q20,2017,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,Correct: 1 Wrong : 0 Let T be a tree with 10 vertices. The sum of the degrees of all the vertices in T is
+GATE_2017_CS1_CS_Q28,2017,CS-1,Engineering Mathematics,Calculus,MEDIUM,x'-2x+1 The value of lim x-1x3-3x2+2
+GATE_2017_CS1_CS_Q30,2017,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,Let U1 and v be two vectors in Rº whose Euclidean norms satisfy ||u ||= 2 ||v Il. What is the value of a such that w =u + av bisects the ang
+GATE_2017_CS1_CS_Q32,2017,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,A computer network uses polynomials over GF(2) for error checking with 8 bits as information bits and uses 13 +x +1 as the generator polynom
+GATE_2017_CS1_CS_Q34,2017,CS-1,Theory of Computation,Context-Free Grammars,MEDIUM,IfG is a grammar with productions S → SaS |aSb |bSa | SS| € where S is the start variable. then which one of the following strings is not ge
+GATE_2017_CS1_CS_Q36,2017,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,Consider the C functions foo and bar given below int foo (int val) { int x = 0; while (val > 0) ( x = x + foo(val--); return vali } int bar 
+GATE_2017_CS1_CS_Q43,2017,CS-1,Theory of Computation,Context-Free Grammars,MEDIUM,Correct : 2 Wrong : 0 Consider the following grammar: stmt -> if expr then expr else expr; stmt | ò expr -> term relop term term term -> id 
+GATE_2017_CS1_CS_Q46,2017,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Correct: 2 Wrong : 0 Consider a database that has the relation schema CR(StudentName, CourseName). An instance of the schema CR is as given "
+GATE_2017_CS1_CS_Q47,2017,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,Correct : 2 Wrong : 0 The number of integers between 1 and 500 (both inclusive) that are divisible by 3 or 5 or 7 is
+GATE_2017_CS1_CS_Q48,2017,CS-1,Algorithms,Time and Space Complexity,MEDIUM,Correct: 2 Wrong : 0 Let A be an array of 31 mumbers consisting of a sequence of O's followed by a sequence of 1's. The problem is to find t
+GATE_2017_CS1_GA_Q56,2017,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"After Rajendra Chola returned from his voyage to Indonesia, he to visit the temple in Thanjavur."
+GATE_2017_CS1_GA_Q63,2017,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,(x+y)-|x-yl The expression - is equal to 2
+GATE_2017_CS1_GA_Q64,2017,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"Arın, Gulab. Neel and Shweta must choose one shirt each from a pile of four shirts coloured red. pink, blue and white respectively. Arun dis"
+GATE_2017_CS2_CS_Q06,2017,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Which of the following statements about parser is/are CORRECT? I. Canonical LR is more powerful than SLR. II. SLR is more powerful than LALR
+GATE_2017_CS2_CS_Q07,2017,CS-2,Programming and Data Structures,Stacks,MEDIUM,Which of the following is/are shared by all the threads in a process? I. Program counter II. Stack III. Address space IV. Registers
+GATE_2017_CS2_CS_Q10,2017,CS-2,Engineering Mathematics,Calculus,MEDIUM,"Iff(x) = R sin (z) + S.f'(F) = V2 and J*f(x)dx = -, then the constants R and S are. respectively"
+GATE_2017_CS2_CS_Q11,2017,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Let p. q, r denote the statements ""It is raining"", ""It is cold"", and ""It is pleasant"", respectively. Then the statement ""It is not raining a"
+GATE_2017_CS2_CS_Q16,2017,CS-2,Theory of Computation,Context-Free Grammars,MEDIUM,"Identify the language generated by the following grammar, where S is the start variable. S → XY X → aX | a Y → aYb|€"
+GATE_2017_CS2_CS_Q17,2017,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,An ER model of a database consists of entity types A and B. These are connected by a relationship R which does not have its own attribute. U
+GATE_2017_CS2_CS_Q23,2017,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,Correct : 1 Wrong : 0 G is an undirected graph with n vertices and 25 edges such that each vertex of G has degree at least 3. Then the maxim
+GATE_2017_CS2_CS_Q24,2017,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Correct : 1 Wrong: 0 Consider a quadratic equation x? - 13x + 36 = 0 with coefficients in a base b. The solutions of this equation in the sa
+GATE_2017_CS2_CS_Q30,2017,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the recurrence function T(n) = S 2T(vn) + 1, n >2 12, 0<n≤2 Then T(n) in terms of O notation is"
+GATE_2017_CS2_CS_Q32,2017,CS-2,Digital Logic,Number Systems,MEDIUM,"Consider the following expression grammar G : E->E-TT T->T +E F F -> (E)I id Which of the following grammars is not left recursive, but is e"
+GATE_2017_CS2_CS_Q33,2017,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,A system shares 9 tape drives. The curent allocation and maximum requirement of tape drives for three processes are shown below: Process Cur
+GATE_2017_CS2_CS_Q35,2017,CS-2,Computer Networks,Network Models,MEDIUM,"Consider two hosts X and Y, connected by a single direct link of rate 10° bits/sec. The distance between the two hosts is 10,000 km and the "
+GATE_2017_CS2_CS_Q36,2017,CS-2,Programming and Data Structures,Trees,MEDIUM,"The pre-order traversal of a binary search tree is given by 12, 8, 6, 2, 7, 9, 10, 16, 15, 19, 17,20. Then the post-order traversal of this "
+GATE_2017_CS2_CS_Q37,2017,CS-2,Programming and Data Structures,C Programming,MEDIUM,"Consider the C program fragment below which is meant to divide x by y using repeated subtractions. The variables x, y. q and r are all unsig"
+GATE_2017_CS2_CS_Q38,2017,CS-2,Programming and Data Structures,C Programming,MEDIUM,"Consider the following C function. int fun (int n) { int i, j; for (i = 1; i <= n; itt) { for (j = l; j < n; j t= i) { printf("" öd sd"",i,j);"
+GATE_2017_CS2_CS_Q47,2017,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Correct: 2 Wrong : 0 1+z If the ordinary generating function of a sequence {an}n=o is — (1-z)3 , then a3 - ao is equal to"
+GATE_2017_CS2_CS_Q50,2017,CS-2,Algorithms,Greedy Algorithms,MEDIUM,"Correct: 2 Wrong : 0 A message is made up entirely of characters from the set X = {P,Q,R,S,T). The table of probabilities for each of the ch"
+GATE_2017_CS2_GA_Q56,2017,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,Choose the option with words that are not synonyms.
+GATE_2017_CS2_GA_Q57,2017,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,Saturn is to be seen on a clear night with the naked eye.
+GATE_2017_CS2_GA_Q59,2017,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,A test has twenty questions worth 100 marks in total. There are two types of questions. Multiple choice questions are worth 3 marks each and
+GATE_2017_CS2_GA_Q62,2017,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"There are three boxes. One contains apples, another contains oranges and the last one contains both apples and oranges. All three are known "
+GATE_2017_CS2_GA_Q64,2017,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"The number of roots of e* + 0.5x2 - 2 = 0 in the range [-5, 5] is"
+GATE_2018_CS_GA_Q06,2018,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"In appreciation of the social improvements completed in a town, a wealthy philanthropist decided to gift Rs 750 to each male senior citizen "
+GATE_2018_CS_GA_Q07,2018,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"If 𝑝𝑞𝑟 ≠ 0 and 𝑝−𝑥 = 1 1 , 𝑞−𝑦 = , 𝑟−𝑧 = 𝑞 𝑟 1 𝑝 , what is the value of the product 𝑥𝑦𝑧?"
+GATE_2018_CS_GA_Q09,2018,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"In the figure below, ∠𝐷𝐸𝐶 + ∠𝐵𝐹𝐶 is equal to ____________ . E D C F B A"
+GATE_2018_CS_GA_Q10,2018,Single,General Aptitude,Quantitative Aptitude,MEDIUM,A six sided unbiased die with four green faces and two red faces is rolled seven times. Which of the following combinations is the most like
+GATE_2018_CS_CS_Q01,2018,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Which one of the following is a closed form expression for the generating function of the sequence {an}, where an = 2n + 3 for all n = 0, 1,"
+GATE_2018_CS_CS_Q07,2018,Single,Theory of Computation,Turing Machines,MEDIUM,The set of all recursively enumerable languages is
+GATE_2018_CS_CS_Q08,2018,Single,Theory of Computation,Context-Free Grammars,MEDIUM,Which one of the following statements is FALSE?
+GATE_2018_CS_CS_Q16,2018,Single,Engineering Mathematics,Calculus,MEDIUM,The value of ∫ 𝑥 cos(𝑥2)𝑑𝑥 0 correct to three decimal places (assuming that 𝜋 = 3.14 ) is _____.
+GATE_2018_CS_CS_Q18,2018,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,The chromatic number of the following graph is _______. CS 5/20 GATE 2018 COMPUTER SCIENCE AND INFORMATION TECHNOLOGY
+GATE_2018_CS_CS_Q19,2018,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,Let G be a finite group on 84 elements. The size of a largest possible proper subgroup of G is ________ .
+GATE_2018_CS_CS_Q32,2018,Single,Engineering Mathematics,Discrete Mathematics,LOW,Consider the following C code. Assume that unsigned long int type length is 64 bits. unsigned long int fun(unsigned long int n){ unsigned lo
+GATE_2018_CS_CS_Q33,2018,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider the unsigned 8-bit fixed point binary number representation below, b7 b6 b5 b4 b3 . b2 b1 b0 where the position of the binary point"
+GATE_2018_CS_CS_Q43,2018,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let G be a graph with 100! vertices, with each vertex labelled by a distinct permutation of the numbers 1,2, … , 100. There is an edge betwe"
+GATE_2018_CS_CS_Q45,2018,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following program written in pseudo-code. Assume that x and y are integers. Count(x,y) { if (y != 1){ if (x != 1) { print(""*"");"
+GATE_2018_CS_CS_Q46,2018,Single,Engineering Mathematics,Discrete Mathematics,LOW,"The number of possible min-heaps containing each value from {1, 2, 3, 4, 5, 6, 7}exactly once is _____. CS 16/20 GATE 2018 COMPUTER SCIENCE "
+GATE_2018_CS_CS_Q47,2018,Single,Algorithms,Greedy Algorithms,MEDIUM,Consider the following undirected graph G: 4 x 1 3 4 5 4 Choose a value for x that will maximize the number of minimum weight spanning trees
+GATE_2018_CS_CS_Q50,2018,Single,Digital Logic,Sequential Circuits,MEDIUM,"The instruction pipeline of a RISC processor has the following stages: Instruction Fetch (IF), Instruction Decode (ID), Operand Fetch (OF), "
+GATE_2018_CS_CS_Q52,2018,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"Given a language 𝐿, define 𝐿𝑖 as follows: 𝐿𝑖 = 𝐿𝑖−1 𝐿0 = {𝜀} ⋅ 𝐿 𝑓𝑜𝑟 𝑎𝑙𝑙 𝑖 > 0 The order of a language L is defined as the smallest k such t"
+GATE_2019_CS_GA_Q01,2019,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"The expenditure on the project as follows: equipment Rs.20 lakhs, salaries Rs.12 lakhs, and contingency Rs.3 lakhs."
+GATE_2019_CS_GA_Q02,2019,Single,General Aptitude,Quantitative Aptitude,MEDIUM,The search engine's business model around the fulcrum of trust.
+GATE_2019_CS_GA_Q04,2019,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"Ten friends planned to share equally the cost of buying a gift for their teacher. When two of them decided not to contribute, each of the ot"
+GATE_2019_CS_GA_Q05,2019,Single,General Aptitude,Quantitative Aptitude,MEDIUM,A court is to a judge as is to a teacher.
+GATE_2019_CS_GA_Q06,2019,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"The police arrested four criminals - P, Q, R and S. The criminals knew each other. They made the following statements: P says ""Q committed t"
+GATE_2019_CS_GA_Q09,2019,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"In a college, there are three student clubs. Sixty students are only in the Drama club, 80 students are only in the Dance club, 30 students "
+GATE_2019_CS_CS_Q02,2019,Single,Digital Logic,Number Systems,MEDIUM,The chip select logic for a certain DRAM chip in a memory system design is shown below. Assume that the memory system has 16 address lines d
+GATE_2019_CS_CS_Q03,2019,Single,Engineering Mathematics,Discrete Mathematics,LOW,Which one of the following kinds of derivation is used by LR parsers?
+GATE_2019_CS_CS_Q04,2019,Single,Digital Logic,Number Systems,MEDIUM,"In 16-bit 2's complement representation, the decimal number -28 is:"
+GATE_2019_CS_CS_Q05,2019,Single,Digital Logic,Number Systems,MEDIUM,"Let U = {1,2, ..., n}. Let A = {(x,X)|x E X, X E UJ. Consider the following two statements on |A). I. |A| = n2n-1 II. |A| = EK=1k(k) Which o"
+GATE_2019_CS_CS_Q06,2019,Single,Engineering Mathematics,Calculus,MEDIUM,Which one of the following is NOT a valid identity?
+GATE_2019_CS_CS_Q07,2019,Single,Theory of Computation,Regular Expressions,MEDIUM,"If L is a regular language over & = (a,b), which one of the following languages is NOT regular ?"
+GATE_2019_CS_CS_Q08,2019,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Consider Z = X - Y, where X, Y and Z are all in sign-magnitude form. X and Y are each represented in n bits. To avoid overflow, the represen"
+GATE_2019_CS_CS_Q10,2019,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let G be an arbitrary group. Consider the following relations on G: i1: Va,b EG, a Rıb ifand only if 7g E G such that a = g-'bg 2: Va,b E G,"
+GATE_2019_CS_CS_Q13,2019,Single,Engineering Mathematics,Calculus,MEDIUM,x*-81 Compute lim — x→32x2-5x-3
+GATE_2019_CS_CS_Q19,2019,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"Consider the grammar given below: S → Aa A → BD B→b|€ D →d€ Let a, b, d, and $ be indexed as follows: a bd $ 3 Compute the FOLLOW set of the"
+GATE_2019_CS_CS_Q21,2019,Single,Engineering Mathematics,Discrete Mathematics,LOW,The value of 351 mod 5 is
+GATE_2019_CS_CS_Q34,2019,Single,Theory of Computation,Regular Expressions,MEDIUM,"Consider the following sets: S1. Set of all recursively enumerable languages over the alphabet {0,1) S2. Set of all syntactically valid C pr"
+GATE_2019_CS_CS_Q35,2019,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider the first order predicate formula ф: vx [(vz z(0=((z=v(=100ш [v(=(=1İ Here 'alb' denotes that ""a divides b', where a and b are inte"
+GATE_2019_CS_CS_Q43,2019,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"Consider the augmented grammar given below: S' → S S → (L) | id L→L,S | S Let Io = CLOSURE ({[S' → •S]}). The number of items in the set GOT"
+GATE_2019_CS_CS_Q44,2019,Single,Engineering Mathematics,Linear Algebra,LOW,Consider the following matrix: [1 2 4 8 1 3 R= 9 27 1 4 16 64 11 5 25 125 ] The absolute value of the product of Eigen values of R is
+GATE_2019_CS_CS_Q47,2019,Single,Engineering Mathematics,Probability and Statistics,MEDIUM,"Suppose Y is distributed uniformly in the open interval (1,6). The probability that the polynomial 3x2 +6xY +3Y + 6 has only real roots is ("
+GATE_2019_CS_CS_Q54,2019,Single,Computer Networks,Network Security,MEDIUM,"In an RSA cryptosystem, the value of the public modulus parameter n is 3007. If it is also known that q(n) = 2880, where ФO denotes Euler's "
+GATE_2020_CS_GA_Q01,2020,Single,General Aptitude,Quantitative Aptitude,MEDIUM,Raman is confident of speaking English six months as he has been practising regularly. the last three weeks.
+GATE_2020_CS_GA_Q02,2020,Single,General Aptitude,Quantitative Aptitude,MEDIUM,His knowledge of the subject was excellent but his classroom performance was
+GATE_2020_CS_GA_Q05,2020,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"There are multiple routes to reach from node 1 to node 2, as shown in the network. 100 200 100 200 300 b 200 2 d 200 100 100 100 The cost of"
+GATE_2020_CS_GA_Q07,2020,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"IfP = 3, R = 27, T = 243, then Q + S ="
+GATE_2020_CS_GA_Q09,2020,Single,General Aptitude,Quantitative Aptitude,MEDIUM,Two straight lines are drawn perpendicular to each other in X-Y plane. If a and ß are the acute angles the straight lines make with the X-ax
+GATE_2020_CS_CS_Q01,2020,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the functions I. e-x II. x2 - sinx III. Vx3+1 Which of the above functions is/are increasing everywhere in [0,1]? (A) Illonly (B) I"
+GATE_2020_CS_CS_Q02,2020,Single,Engineering Mathematics,Discrete Mathematics,LOW,"For parameters a and b, both of which are c(I), T(n)=T(nlª)+1, and T(b) =1. Then T(n) is"
+GATE_2020_CS_CS_Q04,2020,Single,Digital Logic,Number Systems,MEDIUM,Consider the following data path diagram. BUS TEMP1 MAR MDR TR PC RO R1 TEMP2 ALU ToMemory R7 Consider an instruction: R0 < R1 + R2. The fol
+GATE_2020_CS_CS_Q12,2020,Single,Engineering Mathematics,Calculus,MEDIUM,Consider the following statements about process state transitions for a system using preemptive scheduling. I. A running process can move to
+GATE_2020_CS_CS_Q16,2020,Single,Programming and Data Structures,Linked Lists,MEDIUM,"What is the worst case time complexity of inserting n elements into an empty linked list, if the linked list needs to be maintained in sorte"
+GATE_2020_CS_CS_Q17,2020,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let R be the set of all binary relations on the set (1,2,3). Suppose a relation is chosen from R at random. The probability that the chosen "
+GATE_2020_CS_CS_Q18,2020,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,Let G be a group of 35 elements. Then the largest possible size of a subgroup of G other than G itself is
+GATE_2020_CS_CS_Q20,2020,Single,Digital Logic,Combinational Circuits,MEDIUM,"If there are m input lines and n output lines for a decoder that is used to uniquely address a byte addressable 1 KB RAM, then the minimum v"
+GATE_2020_CS_CS_Q24,2020,Single,Theory of Computation,Context-Free Grammars,MEDIUM,Consider the following grammar. S → aSB | d B →b
+GATE_2020_CS_CS_Q37,2020,Single,Digital Logic,Number Systems,MEDIUM,"Consider a schedule of transactions T1 and T2: RA RC WD WB Commit T2 RB WB RD WC Commit Here, RX stands for ""Read(X)"" and WX stands for ""Wri"
+GATE_2020_CS_CS_Q42,2020,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"The number of permutations of the characters in LILAC so that no character appears in its original position, if the two L's are indistinguis"
+GATE_2020_CS_CS_Q47,2020,Single,Programming and Data Structures,Trees,MEDIUM,Consider the array representation of a binary min-heap containing 1023 elements. The minimum number of comparisons required to find the maxi
+GATE_2020_CS_CS_Q48,2020,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following C functions. int tob (int b, int* arr)| int pp (int a, int b) { int i; int arr[20]; for (i=0; b>0; i++) { int i, tot "
+GATE_2020_CS_CS_Q49,2020,Single,Algorithms,Greedy Algorithms,MEDIUM,"The value returned by pp (3,4) is Consider a graph G = (V,E), where V = (01,02,..., 0100), E = {(vi,v;)|1 ≤ i < j ≤ 100), and weight of the "
+GATE_2020_CS_CS_Q52,2020,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Graph G is obtained by adding vertex s to K,, and making s adjacent to every vertex of K34. The minimum number of colours required to edge-c"
+GATE_2021_CS1_GA_Q02,2021,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"A polygon is convex if, for every pair of points, P and Q belonging to the polygon, the line segment PQ lies completely inside or on the pol"
+GATE_2021_CS1_GA_Q04,2021,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"A circular sheet of paper is folded along the lines in the directions shown. The paper, after being punched in the final folded state as sho"
+GATE_2021_CS1_CS_Q02,2021,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Let P be an array containing n integers. Let t be the lowest upper bound on the number of comparisons of the array elements, required to fin"
+GATE_2021_CS1_CS_Q03,2021,CS-1,Algorithms,Time and Space Complexity,MEDIUM,Consider the following three functions. Which one of the following options arranges the functions in the increasing order of asymptotic grow
+GATE_2021_CS1_CS_Q06,2021,CS-1,Digital Logic,Number Systems,MEDIUM,Let the representation of a number in base 3 be 210. What is the hexadecimal representation of the number?
+GATE_2021_CS1_CS_Q10,2021,CS-1,Programming and Data Structures,Trees,MEDIUM,A binary search tree T contains n distinet elements. What is the time complexity of picking an element in T that is smaller than the maximum
+GATE_2021_CS1_CS_Q13,2021,CS-1,Engineering Mathematics,Calculus,MEDIUM,Suppose a database system crashes again while recovering from a previous crash. Assume checkpointing is not done by the database either duri
+GATE_2021_CS1_CS_Q16,2021,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"In an undirected connected planar graph G, there are eight vertices and five faces. The number of edges in G is-"
+GATE_2021_CS1_CS_Q17,2021,CS-1,Algorithms,Greedy Algorithms,MEDIUM,Consider the following undirected graph with edge weights as shown: 0.1 0.1 0.9 0.9 0.9 0.1 0.9 0.1 0.1 0.1 0.9 0.1 The number of minimum-we
+GATE_2021_CS1_CS_Q19,2021,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"There are 6 jobs with distinct difficulty levels, and 3 computers with distinet pro- cessing speeds. Each job is assigned to a computer such"
+GATE_2021_CS1_CS_Q20,2021,CS-1,Engineering Mathematics,Calculus,MEDIUM,Consider the following expression. V2x + 22- 4 lim I→-3 x+3 The value of the above expression (rounded to 2 decimal places) is .
+GATE_2021_CS1_CS_Q26,2021,CS-1,Digital Logic,Boolean Algebra,MEDIUM,"Consider the following grammar (that admits a series of declarations, followed by expressions) and the associated syntax directed translatio"
+GATE_2021_CS1_CS_Q29,2021,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Is tetitihasta, 2lbilb (laocing codeverd coabitinanof shecheda and areock bits the following tables: Data bits Check bits d3 dz 110x0101 989"
+GATE_2021_CS1_CS_Q30,2021,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,Consider the following recurrence relation. J T(n/2) + T(2n/5) + 7n if n > 0 1(n)=11 if n= 0 Which one of the following options is correct?
+GATE_2021_CS1_CS_Q34,2021,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let G be a group of order 6, and H be a subgroup of G such that 1 < |H| < 6. Which one of the following options is correct?"
+GATE_2021_CS1_CS_Q36,2021,CS-1,Engineering Mathematics,Linear Algebra,MEDIUM,"Let G = (V, E) be an undirected unweighted connected graph. The diameter of G is defined as: diam(G) = mex(the length of shortest path betwe"
+GATE_2021_CS1_CS_Q40,2021,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Define R, to be the maximum amount earned by cutting a rod of length n meters into one or more pieces of integer length and selling them. Fo"
+GATE_2021_CS1_CS_Q48,2021,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following ANSI C function: int SimpleFunction(int YI], int n, int x) int total = Y[O], 1oopIndex; for (1oopIndex = 1; 1oopIndex"
+GATE_2021_CS1_CS_Q49,2021,CS-1,Digital Logic,Combinational Circuits,MEDIUM,Consider the sliding window flow-control protocol operating between a sender and a receiver over a full-duplex error-free link. Assume the f
+GATE_2021_CS1_CS_Q55,2021,CS-1,Computer Organization and Architecture,Memory Hierarchy,MEDIUM,"Consider the following instruction sequence where registers R1, R2 and R3 are general purpose and MEMORY|X] denotes the content at the memor"
+GATE_2021_CS2_GA_Q01,2021,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,Gauri said that she can play the keyboard her sister.
+GATE_2021_CS2_GA_Q04,2021,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"(* 2) -(+ 2) =x+2, tbeu the value of xis:"
+GATE_2021_CS2_GA_Q05,2021,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,Pen : Write :: Knife : Which one of the following options maintains a similar logical relation in the above?
+GATE_2021_CS2_GA_Q07,2021,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,A jigsaw puzzle has 2 pieces. One of the pieces is shown above. Which one of the given options for the missing piece when assembled will for
+GATE_2021_CS2_GA_Q10,2021,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"Six students P, Q, R, S, T and U, with distinct heights, compare their heights and make the following observations. Observation I: S is tall"
+GATE_2021_CS2_CS_Q11,2021,CS-2,Engineering Mathematics,Linear Algebra,LOW,"Consider the following sets, where n ≥ 2: S1: Set of all n x n matrices with entries from the set {a,b,c} S2: Set of all functions from the "
+GATE_2021_CS2_CS_Q18,2021,CS-2,Digital Logic,Number Systems,MEDIUM,"If i and y are two decimal digits and (0.1101)2 = (0.8xy5)10, the decimal value of *+y is 919"
+GATE_2021_CS2_CS_Q21,2021,CS-2,Databases,Relational Model,MEDIUM,"A data file consisting of 1,50,000 student-records is stored on a hard disk with block size of 4096 bytes. The data file is sorted on the pr"
+GATE_2021_CS2_CS_Q23,2021,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following ANSI C function: int SomeFunction(int X, int y) { if ((x == 1) || (y == 1)) return 1; if (x == y) return x; if (x > y"
+GATE_2021_CS2_CS_Q26,2021,CS-2,Programming and Data Structures,Stacks,MEDIUM,Consider the string abbccddece. Each letter in the string must be assigned a binary code satisfying the following properties: 1. For any two
+GATE_2021_CS2_CS_Q28,2021,CS-2,Digital Logic,Sequential Circuits,MEDIUM,"Suppose we want to design a synchronous circuit that processes a string of O's and I's. Given a string, it produces another string by replac"
+GATE_2021_CS2_CS_Q29,2021,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"In an examination, a student can choose the order in which two questions (QuesA and QuesB) must be attempted. - If the first question is ans"
+GATE_2021_CS2_CS_Q37,2021,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,"For two n-dimensional real vectors P and Q, the operation s(P, Q) is defined as follows: s(P,Q) =E(P(i]•Q(i)) i=1 Let C be a set of 10-dimen"
+GATE_2021_CS2_CS_Q39,2021,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"For constants a ≥ 1 and b > 1, consider the following recurrence defined on the non-negative integers: T(n) =a-T (Б) + S(n) Which one of the"
+GATE_2021_CS2_CS_Q42,2021,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following multi-threaded code segment (in a mix of C and pseudo- code), invoked by two processes P1 and P2, and each of the pro"
+GATE_2021_CS2_CS_Q50,2021,CS-2,Databases,Relational Model,MEDIUM,"Let S be a set consisting of 10 elements. The number of tuples of the form (A, B) such that A and B are subsets of S, and A C B is - 9.51"
+GATE_2021_CS2_CS_Q51,2021,CS-2,Theory of Computation,Context-Free Grammars,MEDIUM,"Consider the following augmented grammar with {#, @, <, >, a, b, c} as the set of terminals. s'→S S→S#cS S → SS S → S@ S→<S> S → a S →b S→c "
+GATE_2021_CS2_CS_Q54,2021,CS-2,Programming and Data Structures,Hashing,MEDIUM,"Consider a network using the pure ALOHA medium access control protocol, where each frame is of length 1,000 bits. The channel transmission r"
+GATE_2022_CS_GA_Q01,2022,Single,General Aptitude,Quantitative Aptitude,MEDIUM,The _________ is too high for it to be considered _________.
+GATE_2022_CS_CS_Q11,2022,Single,Engineering Mathematics,Discrete Mathematics,LOW,Which one of the following statements is TRUE for all positive functions ( ) f n ?
+GATE_2022_CS_CS_Q15,2022,Single,Programming and Data Structures,Linked Lists,MEDIUM,"Consider the problem of reversing a singly linked list. To take an example, given the linked list below, the reversed linked list should loo"
+GATE_2022_CS_CS_Q18,2022,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Let R1 and R2 be two 4-bit registers that store numbers in 2’s complement form. For the operation R1+R2, which one of the following values o"
+GATE_2022_CS_CS_Q27,2022,Single,Computer Networks,IP Addressing,MEDIUM,G Which of the following statements is/are TRUE for a group ?
+GATE_2022_CS_CS_Q29,2022,Single,Theory of Computation,Context-Free Grammars,MEDIUM,"Consider the augmented grammar with { , *, (, ), } id  as the set of terminals. S S  | S S R R   * | R R P P  ( ) | P S id  If 0 I is"
+GATE_2022_CS_CS_Q30,2022,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider a simple undirected graph of 10 vertices. If the graph is disconnected, then the maximum number of edges it can have is ___________"
+GATE_2022_CS_CS_Q32,2022,Single,Engineering Mathematics,Probability and Statistics,MEDIUM,The number of arrangements of six identical balls in three identical bins is______.
+GATE_2022_CS_CS_Q34,2022,Single,Engineering Mathematics,Calculus,MEDIUM,The value of the following limit is _____________. x lim x   2 0 1x  e
+GATE_2022_CS_CS_Q36,2022,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Which one of the following is the closed form for the generating function of the { } n n sequence 0 a  defined below? a   n n 1, is odd 1"
+GATE_2022_CS_CS_Q39,2022,Single,Digital Logic,Number Systems,MEDIUM,"Let ( ) i R z and ( ) i W z denote read and write operations on a data element z by a transaction i T , respectively. Consider the schedule "
+GATE_2022_CS_CS_Q51,2022,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following recurrence: f  (1) 1; f n f n n    (2 ) 2 ( ) 1, for 1; f n f n n     (2 1) 2 ( ) 1, for 1. Then, which of th"
+GATE_2022_CS_CS_Q57,2022,Single,Computer Networks,Network Models,MEDIUM,"Consider a network with three routers P, Q, R shown in the figure below. All the links have cost of unity. P Q R"
+GATE_2022_CS_CS_Q58,2022,Single,Algorithms,Graph Algorithms,MEDIUM,"The routers exchange distance vector routing information and have converged on the routing tables, after which the link Q−R fails. Assume th"
+GATE_2022_CS_CS_Q59,2022,Single,Engineering Mathematics,Discrete Mathematics,LOW,Consider a 100 Mbps link between an earth station (sender) and a satellite (receiver) at an altitude of 2100 km. The signal propagates at a 
+GATE_2022_CS_CS_Q65,2022,Single,Theory of Computation,Context-Free Grammars,MEDIUM,Consider the following grammar along with translation rules. 1 1 • • • # { * } val val val S S T S S T   • • { } val val S T S T     %
+GATE_2023_CS_GA_Q04,2023,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"A survey for a certain year found that 90% of pregnant women received medical care at least once before giving birth. Of these women, 60% re"
+GATE_2023_CS_GA_Q05,2023,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"Looking at the surface of a smooth 3-dimensional object from the outside, which one of the following options is TRUE?"
+GATE_2023_CS_GA_Q07,2023,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"Consider two functions of time (𝑡), 𝑓(𝑡) = 0.01 𝑡2 𝑔(𝑡) = 4 𝑡 where 0 < 𝑡 < ∞. Now consider the following two statements: (i) For some 𝑡 > 0"
+GATE_2023_CS_GA_Q09,2023,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"( ) f x and ( ) g y are functions of x and y, respectively, and ( ) ( ) f x g y= for all real values of 𝑥 and 𝑦. Which one of the following "
+GATE_2023_CS_GA_Q10,2023,Single,General Aptitude,Quantitative Aptitude,MEDIUM,"Which one of the options best describes the transformation of the 2-dimensional figure P to Q, and then to R, as shown?"
+GATE_2023_CS_CS_Q11,2023,Single,Compiler Design,Runtime Environments,MEDIUM,Consider the following statements regarding the front-end and back-end of a compiler. S1: The front-end includes phases that are independent
+GATE_2023_CS_CS_Q15,2023,Single,Engineering Mathematics,Discrete Mathematics,MEDIUM,"The Lucas sequence Ln is defined by the recurrence relation: Ln = Ln−1 +Ln−2, for n ≥ 3, with L1 = 1 and L2 = 3. Which one of the options gi"
+GATE_2023_CS_CS_Q19,2023,Single,Theory of Computation,Finite Automata,MEDIUM,"Consider the following definition of a lexical token id for an identifier in a program- ming language, using extended regular expressions: l"
+GATE_2023_CS_CS_Q22,2023,Single,Computer Organization and Architecture,Addressing Modes,MEDIUM,Which one or more of the following need to be saved on a context switch from one thread (T1) of a process to another thread (T2) of the same
+GATE_2023_CS_CS_Q25,2023,Single,Algorithms,Graph Algorithms,MEDIUM,Which of the following statements is/are INCORRECT about the OSPF (Open Shortest Path First) routing protocol used in the Internet?
+GATE_2023_CS_CS_Q29,2023,Single,Engineering Mathematics,Discrete Mathematics,LOW,Let f and g be functions of natural numbers given by f(n) = n and g(n) = n2 . Which of the following statements is/are TRUE?
+GATE_2023_CS_CS_Q34,2023,Single,Engineering Mathematics,Discrete Mathematics,LOW,A keyboard connected to a computer is used at a rate of 1 keystroke per second. The computer system polls the keyboard every 10 ms (milli se
+GATE_2023_CS_CS_Q40,2023,Single,Theory of Computation,Pushdown Automata,MEDIUM,"Consider the pushdown automaton (PDA) P below, which runs on the input alpha- bet {a,b}, has stack alphabet {⊥,A}, and has three states {s,p"
+GATE_2023_CS_CS_Q43,2023,Single,Digital Logic,Sequential Circuits,MEDIUM,Consider a sequential digital circuit consisting of T flip-flops and D flip-flops as shown in the figure. CLKIN is the clock input to the ci
+GATE_2023_CS_CS_Q53,2023,Single,Engineering Mathematics,Discrete Mathematics,LOW,"Consider a random experiment where two fair coins are tossed. Let A be the event that denotes HEAD on both the throws, B be the event that d"
+GATE_2023_CS_CS_Q54,2023,Single,Algorithms,Time and Space Complexity,MEDIUM,Consider functions Function 1 and Function 2 expressed in pseudocode as Function 2 for i = 1 to 100∗n do x = x+1; end for follows: Function 
+GATE_2023_CS_CS_Q56,2023,Single,Algorithms,Graph Algorithms,MEDIUM,"Let U= {1,2,3}. Let 2U denote the powerset of U. Consider an undirected graph G whose vertex set is 2U . For any A,B ∈ 2U , (A,B) is an edge"
+GATE_2024_CS1_GA_Q02,2024,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,If two distinct non-zero real variables 𝑥 and 𝑦 are such that (𝑥 + 𝑦) is proportional 𝑥 to (𝑥 − 𝑦) then the value of 𝑦
+GATE_2024_CS1_GA_Q06,2024,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"In the given text, the blanks are numbered (i)−(iv). Select the best match for all the blanks. Steve was advised to keep his head (i) before"
+GATE_2024_CS1_GA_Q10,2024,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,The least number of squares to be added in the figure to make AB a line of symmetry is
+GATE_2024_CS1_CS_Q13,2024,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Consider a system that uses 5 bits for representing signed integers in 2’s complement format. In this system, two integers 𝐴 and 𝐵 are repre"
+GATE_2024_CS1_CS_Q15,2024,CS-1,Computer Organization and Architecture,I/O Organization,MEDIUM,Which one of the following statements is FALSE?
+GATE_2024_CS1_CS_Q24,2024,CS-1,Operating Systems,File Systems,MEDIUM,Which of the following statements about threads is/are TRUE?
+GATE_2024_CS1_CS_Q25,2024,CS-1,Engineering Mathematics,Calculus,MEDIUM,Which of the following process state transitions is/are NOT possible?
+GATE_2024_CS1_CS_Q27,2024,CS-1,Engineering Mathematics,Probability and Statistics,MEDIUM,"Let 𝐴 and 𝐵 be two events in a probability space with 𝑃(𝐴) = 0.3, 𝑃(𝐵) = 0.5, and 𝑃(𝐴 ∩ 𝐵) = 0.1. Which of the following statements is/are T"
+GATE_2024_CS1_CS_Q28,2024,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,Consider the circuit shown below where the gates may have propagation delays. Assume that all signal transitions occur instantaneously and t
+GATE_2024_CS1_CS_Q34,2024,CS-1,Algorithms,Graph Algorithms,MEDIUM,"The number of spanning trees in a complete graph of 4 vertices labelled A, B, C, and D is _________"
+GATE_2024_CS1_CS_Q40,2024,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,Consider the following two threads T1 and T2 that update two shared variables a and b. Assume that initially a = b = 1. Though context switc
+GATE_2024_CS1_CS_Q41,2024,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"An array [82, 101, 90, 11, 111, 75, 33, 131, 44, 93] is heapified. Which one of the following options represents the first three elements in"
+GATE_2024_CS1_CS_Q42,2024,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider the following recurrence relation: 𝑇(𝑛) = {√𝑛𝑇(√𝑛) + 𝑛 for 𝑛 ≥ 1, 1 for 𝑛 = 1. Which one of the following options is CORRECT?"
+GATE_2024_CS1_CS_Q46,2024,CS-1,Digital Logic,Number Systems,MEDIUM,"Consider the following read-write schedule 𝑆 over three transactions 𝑇 1, 𝑇2, and 𝑇3, where the subscripts in the schedule indicate transact"
+GATE_2024_CS1_CS_Q48,2024,CS-1,Digital Logic,Boolean Algebra,MEDIUM,"Consider the following C function definition. int f(int x, int y) { for (int i=0; i<y; i++) { x=x+x+y; } return x; } Which of the following "
+GATE_2024_CS1_CS_Q52,2024,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the operators ◊ and □ defined by 𝑎 ◊ 𝑏 = 𝑎 + 2𝑏, 𝑎□𝑏 = 𝑎𝑏, for positive integers. Which of the following statements is/are TRUE?"
+GATE_2024_CS1_CS_Q58,2024,CS-1,Computer Networks,IP Addressing,MEDIUM,Consider the entries shown below in the forwarding table of an IP router. Each entry consists of an IP prefix and the corresponding next hop
+GATE_2024_CS1_CS_Q60,2024,CS-1,Algorithms,Graph Algorithms,MEDIUM,The number of edges present in the forest generated by the DFS traversal of an undirected graph 𝐺 with 100 vertices is 40. The number of con
+GATE_2024_CS2_GA_Q03,2024,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"In an engineering college of 10,000 students, 1,500 like neither their core branches nor other branches. The number of students who like the"
+GATE_2024_CS2_GA_Q04,2024,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"For positive non-zero real variables 𝑥 and 𝑦, if ln (𝑥 + 𝑦 2 ) = 1 𝑥 2 [ln⁡(𝑥) + ln⁡(𝑦)] is then, the value of 𝑦 + 𝑦 𝑥"
+GATE_2024_CS2_GA_Q08,2024,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,The pie charts depict the shares of various power generation technologies in the total electricity generation of a country for the years 200
+GATE_2024_CS2_CS_Q15,2024,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let 𝑇(𝑛) be the recurrence relation defined as follows: 𝑇(0) = 1, 𝑇(1) = 2, and 𝑇(𝑛) = 5𝑇(𝑛 − 1) − 6𝑇(𝑛 − 2) for 𝑛 ≥ 2 Which one of the foll"
+GATE_2024_CS2_CS_Q19,2024,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Once the DBMS informs the user that a transaction has been successfully completed, its effect should persist even if the system crashes befo"
+GATE_2024_CS2_CS_Q22,2024,CS-2,Theory of Computation,Finite Automata,MEDIUM,Which one of the following regular expressions is equivalent to the language accepted by the DFA given below? 0 1 0 1
+GATE_2024_CS2_CS_Q26,2024,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Which of the following file organizations is/are I/O efficient for the scan operation in DBMS?
+GATE_2024_CS2_CS_Q33,2024,CS-2,Programming and Data Structures,C Programming,MEDIUM,Consider the following C function definition. int fX(char *a){ char *b = a; while(*b) b++; return b - a;} Which of the following statements 
+GATE_2024_CS2_CS_Q34,2024,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let 𝑃 be the partial order defined on the set {1,2,3,4} as follows 𝑃 = {(𝑥, 𝑥)⁡|⁡𝑥⁡ ∈ {1,2,3,4}} ∪ {(1,2), (3,2), (3,4)} The number of total"
+GATE_2024_CS2_CS_Q35,2024,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Let 𝐴⁡be an array containing integer values. The distance of 𝐴 is defined as the minimum number of elements in 𝐴 that must be replaced with 
+GATE_2024_CS2_CS_Q42,2024,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Consider an array X that contains n positive integers. A subarray of X is defined to be a sequence of array locations with consecutive indic
+GATE_2024_CS2_CS_Q43,2024,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Consider the following expression: 𝑥[𝑖] = (𝑝 + 𝑟) ∗ −𝑠[𝑖] + 𝑢/𝑤. The following sequence shows the list of triples representing the given exp
+GATE_2024_CS2_CS_Q55,2024,CS-2,Programming and Data Structures,Hashing,MEDIUM,Consider an Ethernet segment with a transmission speed of 108 bits/sec and a maximum segment length of 500 meters. If the speed of propagati
+GATE_2024_CS2_CS_Q57,2024,CS-2,Computer Organization and Architecture,Addressing Modes,MEDIUM,"A processor with 16 general purpose registers uses a 32-bit instruction format. The instruction format consists of an opcode field, an addre"
+GATE_2024_CS2_CS_Q61,2024,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,A processor uses a 32-bit instruction format and supports byte-addressable memory access. The ISA of the processor has 150 distinct instruct
+GATE_2024_CS2_CS_Q63,2024,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Let 𝑍𝑛 be the group of integers {0, 1, 2, … , 𝑛 − 1} with addition modulo 𝑛 as the group operation. The number of elements in the group 𝑍2 ×"
+GATE_2024_CS2_CS_Q65,2024,CS-2,Theory of Computation,Context-Free Grammars,MEDIUM,"Consider the following augmented grammar, which is to be parsed with a SLR parser. The set of terminals is {𝑎,𝑏,𝑐,𝑑,#,@} 𝑆′ → 𝑆 𝑆 → 𝑆𝑆⁡|⁡𝐴𝑎⁡"
+GATE_2025_CS1_GA_Q04,2025,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"Consider the relationships among P, Q, R, S, and T: • P is the brother of Q. • S is the daughter of Q. • T is the sister of S. • R is the mo"
+GATE_2025_CS1_GA_Q10,2025,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,A shop has 4 distinct flavors of ice-cream. One can purchase any number of scoops of any flavor. The order in which the scoops are purchased
+GATE_2025_CS1_CS_Q15,2025,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"A schedule of three database transactions 𝑇 1, 𝑇2, and 𝑇3 is shown. 𝑅𝑖(𝐴) and 𝑊 𝑖(𝐴) denote read and write of data item 𝐴 by transaction 𝑇𝑖,"
+GATE_2025_CS1_CS_Q20,2025,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider the following recurrence relation: 𝑇(𝑛) = 2𝑇(𝑛 − 1) + 𝑛2𝑛 for 𝑛 > 0, 𝑇(0) = 1. Which ONE of the following options is CORRECT?"
+GATE_2025_CS1_CS_Q21,2025,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following 𝐵+ tree with 5 nodes, in which a node can store at most 3 key values. The value 23 is now inserted in the 𝐵+ tree. Wh"
+GATE_2025_CS1_CS_Q25,2025,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,The number −6 can be represented as 1010 in 4-bit 2’s complement representation. Which of the following is/are CORRECT 2’s complement repres
+GATE_2025_CS1_CS_Q30,2025,CS-1,Programming and Data Structures,C Programming,MEDIUM,"Let 𝑆 be the set of all ternary strings defined over the alphabet {𝑎, 𝑏, 𝑐}. Consider all strings in 𝑆 that contain at least one occurrence "
+GATE_2025_CS1_CS_Q33,2025,CS-1,Algorithms,Time and Space Complexity,MEDIUM,"The pseudocode of a function fun() is given below: fun(int A[0,…,n-1]){ for i=0 to n-2 for j=0 to n-i-2 if (A[j]>A[j+1]) then swap A[j] and "
+GATE_2025_CS1_CS_Q46,2025,CS-1,Compiler Design,Runtime Environments,MEDIUM,Which of the following statement(s) is/are TRUE while computing First and Follow during top down parsing by a compiler?
+GATE_2025_CS1_CS_Q51,2025,CS-1,Operating Systems,File Systems,MEDIUM,"A disk of size 512M bytes is divided into blocks of 64K bytes. A file is stored in the disk using linked allocation. In linked allocation, e"
+GATE_2025_CS2_GA_Q03,2025,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"If 𝑃𝑒𝑥 = 𝑄𝑒−𝑥 for all real values of 𝑥, which one of the following statements is true?"
+GATE_2025_CS2_GA_Q06,2025,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"Based only on the conversation below, identify the logically correct inference: “Even if I had known that you were in the hospital, I would "
+GATE_2025_CS2_GA_Q07,2025,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"If IMAGE and FIELD are coded as FHBNJ and EMFJG respectively then, which one among the given options is the most appropriate code for BEACH "
+GATE_2025_CS2_GA_Q10,2025,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,"The diagram below shows a river system consisting of 7 segments, marked P, Q, R, S, T, U, and V. It splits the land into 5 zones, marked Z1,"
+GATE_2025_CS2_CS_Q11,2025,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"If 𝐴 = (1 2 2 −1), then which ONE of the following is 𝐴8 ?"
+GATE_2025_CS2_CS_Q12,2025,CS-2,Engineering Mathematics,Calculus,MEDIUM,"𝑥 The value of 𝑥 such that 𝑥 > 1, satisfying the equation ∫ 𝑡 ln 𝑡 𝑑𝑡 = 1 1 is 4"
+GATE_2025_CS2_CS_Q20,2025,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Consider an unordered list of 𝑁 distinct integers. What is the minimum number of element comparisons required to find an integer in the list
+GATE_2025_CS2_CS_Q21,2025,CS-2,Digital Logic,Boolean Algebra,MEDIUM,Consider the following statements about the use of backpatching in a compiler for intermediate code generation: (I) Backpatching can be used
+GATE_2025_CS2_CS_Q27,2025,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"An audit of a banking transactions system has found that on an earlier occasion, two joint holders of account 𝐴 attempted simultaneous trans"
+GATE_2025_CS2_CS_Q31,2025,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Consider the following logic circuit diagram. Which is/are the CORRECT option(s) for the output function 𝐹?
+GATE_2025_CS2_CS_Q32,2025,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,The following two signed 2’s complement numbers (multiplicand M and multiplier Q) are being multiplied using Booth’s algorithm: M: 1100 1101
+GATE_2025_CS2_CS_Q35,2025,CS-2,Programming and Data Structures,Trees,MEDIUM,"Suppose the values 10, −4, 15, 30, 20, 5, 60, 19 are inserted in that order into an initially empty binary search tree. Let 𝑇 be the resulti"
+GATE_2025_CS2_CS_Q36,2025,CS-2,Digital Logic,Combinational Circuits,MEDIUM,Suppose we are transmitting frames between two nodes using Stop-and-Wait protocol. The frame size is 3000 bits. The transmission rate of the
+GATE_2025_CS2_CS_Q50,2025,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Which of the following Boolean algebraic equation(s) is/are CORRECT?
+GATE_2025_CS2_CS_Q51,2025,CS-2,Theory of Computation,Context-Free Grammars,MEDIUM,Consider two grammars 𝐺1 and 𝐺2 with the production rules given below: 𝐺1: 𝑆 → 𝑖𝑓 𝐸 𝑡ℎ𝑒𝑛 𝑆 | 𝑖𝑓 𝐸 𝑡ℎ𝑒𝑛 𝑆 𝑒𝑙𝑠𝑒 𝑆 | 𝑎 𝐸 → 𝑏 𝐺2: 𝑆 → 𝑖𝑓 𝐸 𝑡ℎ𝑒𝑛 
+GATE_2025_CS2_CS_Q57,2025,CS-2,Databases,Indexing,MEDIUM,"In a B+ - tree where each node can hold at most four key values, a root to leaf path consists of the following nodes: A = (49, 77, 83, -), B"
+GATE_2025_CS2_CS_Q64,2025,CS-2,Engineering Mathematics,Probability and Statistics,MEDIUM,A quadratic polynomial (𝑥 − 𝛼)(𝑥 − 𝛽) over complex numbers is said to be square invariant if (𝑥 − 𝛼)(𝑥 − 𝛽) = (𝑥 − 𝛼2)(𝑥 − 𝛽2). Suppose from
+GATE_2025_CS2_CS_Q65,2025,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"The unit interval (0,1) is divided at a point chosen uniformly distributed over (0,1) in ℝ into two disjoint subintervals. The expected leng"
+GATE_2026_CS1_GA_Q03,2026,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,Consider a knock-out women's badminton singles tournament where there are no ties. The loser in each game is eliminated from the tournament.
+GATE_2026_CS1_GA_Q04,2026,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,A student needs to enroll for a minimum of 60 credits. A student cannot enroll for more than 70 credits. The credits are divided amongst pro
+GATE_2026_CS1_GA_Q08,2026,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"For positive real numbers S and K, the function Hk (S) is defined as: Hк(S) = max(S-K,O). The max function is defined as: when a > b max(a,b"
+GATE_2026_CS1_GA_Q09,2026,CS-1,General Aptitude,Quantitative Aptitude,MEDIUM,"In the 2020 summer Olympics' Javelin throw finals, Neeraj Chopra exhibited a spectacular performance to win the gold medal. The silver medal"
+GATE_2026_CS1_CS_Q17,2026,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider the following recurrence relations: Foralln > 1, T (n) = 4T, () + T2(n) T2(n) = 5T2 (f) + 0(1og,n) Assume that for all n ≤ 1,T1(n) "
+GATE_2026_CS1_CS_Q22,2026,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the 8-bit signed integers X, Y and Z represented using the sign-magnitude form. The binary representations of X and Y are as follow"
+GATE_2026_CS1_CS_Q27,2026,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following C statements: char *str1 = ""Hello; /* Statement S1 */ char *str2 = ""Hello;""; /* Statement S2 */ int *str3 = ""Hello""; "
+GATE_2026_CS1_CS_Q45,2026,CS-1,Digital Logic,Combinational Circuits,MEDIUM,"Consider the implementation of sliding window protocol over a lossless link, with a window size of W frames, where each frame is of size 100"
+GATE_2026_CS1_CS_Q54,2026,CS-1,Computer Organization and Architecture,Cache,MEDIUM,Consider a system that has a cache memory unit and a memory management unit (MMU). The address input to the cache memory is a physical addre
+GATE_2026_CS1_CS_Q55,2026,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"An undirected, unweighted, simple graph G(V, E) is said to be 2-colorable if there exists a function c: V → {0,1} such that for every (u, v)"
+GATE_2026_CS1_CS_Q57,2026,CS-1,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Let G be an undirected graph, which is a path on 8 vertices. The number of matchings in Gis • (answer in integer)"
+GATE_2026_CS1_CS_Q60,2026,CS-1,Digital Logic,Sequential Circuits,MEDIUM,"The EX stage of apipelined processor performs the memory read operations for LOAD instructions, and the operations for the arithmetic and lo"
+GATE_2026_CS1_CS_Q61,2026,CS-1,Engineering Mathematics,Discrete Mathematics,LOW,Consider the recursive functions represented by the following code segment: int bar(int n){ if (n == 1) return 0; else return 1 + bar(n/2); 
+GATE_2026_CS2_GA_Q08,2026,CS-2,General Aptitude,Quantitative Aptitude,MEDIUM,Figures (i) and (ii) represent intercity highway systems. The black dots represent cities and the line segments between them represent inter
+GATE_2026_CS2_CS_Q12,2026,CS-2,Programming and Data Structures,Trees,MEDIUM,The set T represents various traversals over binary tree. The set S represents the order of visiting nodes during a traversal. T S I: Inorde
+GATE_2026_CS2_CS_Q15,2026,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"In the context of DBMS, consider the two sets T and S given below. T S I: Logical schema L: Views Il: Physical schema M: File organization a"
+GATE_2026_CS2_CS_Q16,2026,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Which one of the following options is not a property of Boolean Algebra? Note: + is OR operation, . is AND operation, and 'is NOT operation"
+GATE_2026_CS2_CS_Q20,2026,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Consider concurrent execution of two transactions 𝑇1 and 𝑇2 in a DBMS, both of which access a data object 𝐴. For these two transactions to n"
+GATE_2026_CS2_CS_Q21,2026,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,Consider a file of size 4 million bytes being transferred between two hosts connected via a path consisting of three consecutive links of ba
+GATE_2026_CS2_CS_Q24,2026,CS-2,Algorithms,Time and Space Complexity,MEDIUM,"Consider the following functions, where n is a positive integer. n1/3 , log(n), log(n!), 210g(n) Which one of the following options lists th"
+GATE_2026_CS2_CS_Q25,2026,CS-2,Algorithms,Time and Space Complexity,MEDIUM,Which of the following can be recurrence relation(s) corresponding to an algorithm with time complexity O(n)?
+GATE_2026_CS2_CS_Q27,2026,CS-2,Engineering Mathematics,Calculus,MEDIUM,"For a real number a, let I(a) = SL, (3x2 - ax + 1) dx. Which of the following statements is/are true?"
+GATE_2026_CS2_CS_Q28,2026,CS-2,Digital Logic,Number Systems,MEDIUM,"In a system, numbers are represented using 4-bit two's complement form. Consider four numbers N1=1011, N2 =1101, N3 =1010 and N4 =1001 in th"
+GATE_2026_CS2_CS_Q29,2026,CS-2,Theory of Computation,Context-Free Grammars,MEDIUM,Which of the following grammars is/are ambiguous?
+GATE_2026_CS2_CS_Q34,2026,CS-2,Digital Logic,Number Systems,MEDIUM,The 32-bit IEEE 754 single precision representation of a number is 0xC2710000. The number in decimal representation is ________. (rounded of
+GATE_2026_CS2_CS_Q47,2026,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,Consider the following two finite automata D1 and Dz. DI Dz Which of the following statements is/are true?
+GATE_2026_CS2_CS_Q53,2026,CS-2,Computer Organization and Architecture,I/O Organization,MEDIUM,"To keep track of free blocks in a file system, one of the two approaches is generally used - using bitmaps (bit vectors) or using linked lis"
+GATE_2026_CS2_CS_Q59,2026,CS-2,Engineering Mathematics,Discrete Mathematics,MEDIUM,"Consider the digital circuit shown below with two input lines A and B, two select lines SO and S1, and an output line Y. The blocks Q and M "
+GATE_2026_CS2_CS_Q61,2026,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Consider the following ANSI-C function. int func(int start, int end){ int length=end+1-start; if((length<1)||(start<ø)||(end<0)){ return(0);"
+GATE_2026_CS2_CS_Q64,2026,CS-2,Engineering Mathematics,Discrete Mathematics,LOW,"Consider a function f: (0,1) → {0, 1) defined as follows. For a real number r € (0,1), f(r) = 1 if the second digit after the decimal point "
