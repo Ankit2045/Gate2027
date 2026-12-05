@@ -39,7 +39,7 @@ const EMPTY_FILTERS = {
   hasSolution: 'ALL',
 };
 
-export default function PracticePage() {
+export default function PracticePage({ fixedPaperCode = '' } = {}) {
   const [searchParams] = useSearchParams();
   const initialSubjectId = searchParams.get('subjectId') || '';
   const initialTopicId = searchParams.get('topicId') || '';
@@ -79,7 +79,8 @@ export default function PracticePage() {
   const timerRef = useRef(null);
 
   function refreshMeta() {
-    return apiFetch('/questions/meta')
+    const qs = fixedPaperCode ? `?paperCode=${encodeURIComponent(fixedPaperCode)}` : '';
+    return apiFetch(`/questions/meta${qs}`)
       .then((res) => {
         setMeta(res);
         return res;
@@ -157,6 +158,7 @@ export default function PracticePage() {
       const qs = new URLSearchParams();
       qs.set('page', String(targetPage));
       qs.set('limit', '25');
+      if (fixedPaperCode) qs.set('paperCode', fixedPaperCode);
       if (modeVal && modeVal !== 'browse') {
         qs.set('mode', modeVal);
         if (modeVal === 'random') qs.set('shuffle', '1');
@@ -346,7 +348,9 @@ export default function PracticePage() {
       {/* Top Header + Breadcrumbs */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-xl font-bold tracking-tight">Practice Arena</h1>
+          <h1 className="text-xl font-bold tracking-tight">
+            {fixedPaperCode === 'CUET-ENG' ? 'CUET PG English — Practice' : 'Practice Arena'}
+          </h1>
           <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
             <button type="button" onClick={resetToTopics} className="hover:text-indigo-500 font-medium">
               All Topics
@@ -708,6 +712,7 @@ export default function PracticePage() {
                   <option value="">All Marks</option>
                   <option value="1">1 Mark</option>
                   <option value="2">2 Marks</option>
+                  <option value="4">4 Marks</option>
                 </select>
 
                 <select
@@ -811,7 +816,7 @@ export default function PracticePage() {
                     <div className="flex flex-wrap items-center gap-2 text-xs">
                       <span className="font-mono font-bold text-slate-500">#{(page - 1) * 25 + idx + 1}</span>
                       <span className="font-bold px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">
-                        GATE {q.year} {q.session !== 'Single' ? `• ${q.session}` : ''} • Q.{q.original_q_no}
+                        {q.paper_code === 'CUET-ENG' ? 'CUET' : 'GATE'} {q.year} {q.session !== 'Single' ? `• ${q.session}` : ''} • Q.{q.original_q_no}
                       </span>
                       <span className="font-semibold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">
                         {q.question_type}
@@ -868,7 +873,7 @@ export default function PracticePage() {
           <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200 dark:border-slate-800">
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs font-bold px-2.5 py-1 rounded-md bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">
-                GATE {currentQ.year} {currentQ.session !== 'Single' ? `• ${currentQ.session}` : ''} • {currentQ.section} Q.{currentQ.original_q_no}
+                {currentQ.paper_code === 'CUET-ENG' ? 'CUET' : 'GATE'} {currentQ.year} {currentQ.session !== 'Single' ? `• ${currentQ.session}` : ''} • {currentQ.section} Q.{currentQ.original_q_no}
               </span>
               <span className="text-xs font-semibold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">
                 {currentQ.question_type}

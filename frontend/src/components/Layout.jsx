@@ -18,13 +18,15 @@ import {
   X,
   GraduationCap,
   Users,
+  BookMarked,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 
-const NAV_ITEMS = [
+const BASE_NAV_ITEMS = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard },
   { to: '/practice', label: 'Practice', icon: Target },
+  { to: '/cuet', label: 'CUET Practice', icon: BookMarked, onlyPaper: 'XH-C2' },
   { to: '/tests', label: 'Tests', icon: FileCheck2 },
   { to: '/explorer', label: 'PYQ Explorer', icon: Search },
   { to: '/revision', label: 'Revision', icon: RotateCcw },
@@ -41,6 +43,8 @@ export default function Layout() {
   const { theme, toggleTheme } = useTheme();
   const [mobileOpen, setMobileOpen] = useState(false);
   const navigate = useNavigate();
+
+  const navItems = BASE_NAV_ITEMS.filter((item) => !item.onlyPaper || item.onlyPaper === user?.paper_code);
 
   function handleLogout() {
     logout();
@@ -65,7 +69,7 @@ export default function Layout() {
         </div>
 
         <nav className="mt-3 px-3 space-y-1">
-          {NAV_ITEMS.map(({ to, label, icon: Icon }) => (
+          {navItems.map(({ to, label, icon: Icon }) => (
             <NavLink
               key={to}
               to={to}

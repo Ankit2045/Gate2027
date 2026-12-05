@@ -35,7 +35,8 @@ function AppRoutes() {
       <Route path="/auth" element={user ? <Navigate to="/" replace /> : <AuthPage />} />
       <Route path="/" element={user ? <Layout /> : <Navigate to="/auth" replace />}>
         <Route index element={<DashboardPage />} />
-        <Route path="practice" element={<PracticePage />} />
+        <Route path="practice" element={<PracticePage key="gate-practice" />} />
+        <Route path="cuet" element={<PracticePage key="cuet-practice" fixedPaperCode="CUET-ENG" />} />
         <Route path="tests" element={<TestsPage />} />
         <Route path="tests/attempt/:attemptId" element={<TestExamPage />} />
         <Route path="tests/report/:attemptId" element={<TestReportPage />} />

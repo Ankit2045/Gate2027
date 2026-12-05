@@ -34,11 +34,21 @@ const SUBJECT_ORDER_BY_PAPER = {
     'Literary Criticism & Theory',
     'Literary Forms, Genres & Rhetoric',
   ],
+  'CUET-ENG': [
+    'Part A: General Ability & Verbal Aptitude',
+    'History of English & British Literature',
+    'Indian Writing in English & Bhasha Classics',
+    'American & World Literatures',
+    'Literary Criticism, Theory & Indian Aesthetics',
+    'Literary Forms, Genres, Terms & Chronology',
+    'Reading Comprehension & Literary Appreciation',
+  ],
 };
 
 const SOURCES = [
   { file: 'QUESTIONS.json', defaultPaperCode: 'CS' },
   { file: 'QUESTIONS_XH_C2.json', defaultPaperCode: 'XH-C2' },
+  { file: 'QUESTIONS_CUET_ENG.json', defaultPaperCode: 'CUET-ENG' },
 ];
 
 async function importDataset(db, questions, defaultPaperCode) {
@@ -233,7 +243,18 @@ async function importAll() {
     grp.questions.sort((a, b) => a.question_order - b.question_order);
     const totalMarks = grp.questions.reduce((acc, x) => acc + Number(x.marks), 0);
     const sessSuffix = grp.session === 'Single' ? '' : ` (${grp.session})`;
-    const title = `GATE ${grp.paper_code} ${grp.year}${sessSuffix}`;
+    const title =
+      grp.paper_code === 'CUET-ENG'
+        ? `CUET PG English ${grp.year}${sessSuffix}`
+        : `GATE ${grp.paper_code} ${grp.year}${sessSuffix}`;
+    const durMins =
+      grp.paper_code === 'CUET-ENG'
+        ? grp.year === 2025
+          ? 90
+          : grp.year === 2024
+          ? 105
+          : 120
+        : 180;
 
     await db.collection('tests').updateOne(
       { paper_key: paperKey },
@@ -245,7 +266,7 @@ async function importAll() {
           year: grp.year,
           session: grp.session,
           paper_key: paperKey,
-          duration_minutes: 180,
+          duration_minutes: durMins,
           total_marks: totalMarks,
           question_count: grp.questions.length,
           questions: grp.questions.map((x) => ({

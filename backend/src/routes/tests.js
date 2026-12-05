@@ -11,7 +11,10 @@ router.get('/', async (req, res, next) => {
   try {
     const db = await getDb();
     const userId = toObjectId(req.user.id);
-    const paperCode = await getUserPaperCode(db, userId);
+    const userPaperCode = await getUserPaperCode(db, userId);
+    const requestedPaperCode = req.query.paperCode ? String(req.query.paperCode) : userPaperCode;
+    const paperCode =
+      requestedPaperCode === 'CUET-ENG' && userPaperCode === 'XH-C2' ? 'CUET-ENG' : userPaperCode;
     const { category } = req.query;
     const filter = { paper_code: paperCode };
     if (category && category !== 'ALL') filter.category = String(category);
@@ -99,18 +102,26 @@ router.post('/create', async (req, res, next) => {
       difficulty = null,
       questionCount = 25,
       durationMinutes = 60,
+      paperCode: reqPaperCode = null,
     } = req.body || {};
 
     if (!title || !String(title).trim()) {
       return res.status(400).json({ error: 'Test title is required.' });
     }
 
-    const limitCount = Math.min(85, Math.max(1, Number(questionCount) || 25));
-    const paperCode = await getUserPaperCode(db, userId);
+    const limitCount = Math.min(100, Math.max(1, Number(questionCount) || 25));
+    const userPaperCode = await getUserPaperCode(db, userId);
+    const paperCode =
+      reqPaperCode === 'CUET-ENG' && userPaperCode === 'XH-C2' ? 'CUET-ENG' : userPaperCode;
     let selected = [];
 
     if (category === 'full_mock') {
-      if (paperCode === 'XH-C2') {
+      if (paperCode === 'CUET-ENG') {
+        selected = await db
+          .collection('questions')
+          .aggregate([{ $match: { paper_code: 'CUET-ENG' } }, { $sample: { size: 75 } }])
+          .toArray();
+      } else if (paperCode === 'XH-C2') {
         const [ga1, ga2, b1, b2, c1, c2] = await Promise.all([
           db.collection('questions').aggregate([{ $match: { paper_code: 'XH-C2', section: 'GA', marks: 1 } }, { $sample: { size: 5 } }]).toArray(),
           db.collection('questions').aggregate([{ $match: { paper_code: 'XH-C2', section: 'GA', marks: 2 } }, { $sample: { size: 5 } }]).toArray(),

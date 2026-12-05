@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Play, Plus, BarChart2, FileText, Clock, Award, ChevronDown, ChevronUp, GitCompare } from 'lucide-react';
 import { apiFetch } from '../utils/api';
 import { formatIST } from '../utils/formatters';
+import { useAuth } from '../context/AuthContext';
 
 const CATEGORIES = [
   { id: 'ALL', label: 'All Tests' },
@@ -14,13 +15,17 @@ const CATEGORIES = [
 ];
 
 export default function TestsPage() {
+  const { user } = useAuth();
   const navigate = useNavigate();
+  const [paperCodeFilter, setPaperCodeFilter] = useState('');
   const [category, setCategory] = useState('ALL');
   const [tests, setTests] = useState([]);
   const [expanded, setExpanded] = useState({});
   const [loading, setLoading] = useState(true);
   const [showCreate, setShowCreate] = useState(false);
   const [meta, setMeta] = useState({ subjects: [], topics: [], years: [] });
+
+  const effectivePaper = paperCodeFilter || (user?.paper_code === 'XH-C2' ? 'XH-C2' : 'CS');
 
   const [form, setForm] = useState({
     title: '',
@@ -39,7 +44,9 @@ export default function TestsPage() {
   async function loadTests() {
     setLoading(true);
     try {
-      const data = await apiFetch(`/tests?category=${category}`);
+      const qs = new URLSearchParams({ category });
+      if (paperCodeFilter) qs.set('paperCode', paperCodeFilter);
+      const data = await apiFetch(`/tests?${qs.toString()}`);
       setTests(data.tests || []);
     } finally {
       setLoading(false);
@@ -48,11 +55,12 @@ export default function TestsPage() {
 
   useEffect(() => {
     loadTests();
-  }, [category]);
+  }, [category, paperCodeFilter]);
 
   useEffect(() => {
-    apiFetch('/questions/meta').then(setMeta).catch(console.error);
-  }, []);
+    const qs = paperCodeFilter ? `?paperCode=${encodeURIComponent(paperCodeFilter)}` : '';
+    apiFetch(`/questions/meta${qs}`).then(setMeta).catch(console.error);
+  }, [paperCodeFilter]);
 
   async function handleStart(testId, forceNew = false) {
     try {
@@ -74,6 +82,7 @@ export default function TestsPage() {
         method: 'POST',
         body: JSON.stringify({
           ...form,
+          paperCode: effectivePaper,
           marksFilter: form.marksFilter ? Number(form.marksFilter) : null,
           questionCount: Number(form.questionCount),
           durationMinutes: Number(form.durationMinutes),
@@ -113,18 +122,44 @@ export default function TestsPage() {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-xl font-bold tracking-tight">Test Center (GATE Exam Environment)</h1>
+          <h1 className="text-xl font-bold tracking-tight">
+            {effectivePaper === 'CUET-ENG' ? 'Test Center (CUET PG English)' : 'Test Center (GATE Exam Environment)'}
+          </h1>
           <p className="text-xs text-slate-500 dark:text-slate-400">
-            Separate from Practice • Official GATE marking scheme • All attempts preserved & grouped per test
+            Separate from Practice • Official {effectivePaper === 'CUET-ENG' ? 'CUET (+4/-1)' : 'GATE'} marking scheme • All attempts preserved
           </p>
         </div>
-        <button
-          type="button"
-          onClick={() => setShowCreate((s) => !s)}
-          className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 px-3.5 py-2 text-xs font-semibold text-white"
-        >
+        <div className="flex flex-wrap items-center gap-2">
+          {user?.paper_code === 'XH-C2' && (
+            <div className="inline-flex rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-0.5 text-xs">
+              <button
+                type="button"
+                onClick={() => setPaperCodeFilter('')}
+                className={`px-3 py-1.5 rounded-md font-semibold ${
+                  effectivePaper === 'XH-C2' ? 'bg-indigo-600 text-white' : 'text-slate-500'
+                }`}
+              >
+                GATE XH-C2
+              </button>
+              <button
+                type="button"
+                onClick={() => setPaperCodeFilter('CUET-ENG')}
+                className={`px-3 py-1.5 rounded-md font-semibold ${
+                  effectivePaper === 'CUET-ENG' ? 'bg-indigo-600 text-white' : 'text-slate-500'
+                }`}
+              >
+                CUET PG English
+              </button>
+            </div>
+          )}
+          <button
+            type="button"
+            onClick={() => setShowCreate((s) => !s)}
+            className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 px-3.5 py-2 text-xs font-semibold text-white"
+          >
           <Plus className="h-4 w-4" /> Create Mock / Custom Test
         </button>
+        </div>
       </div>
 
       {/* Category Tabs */}
